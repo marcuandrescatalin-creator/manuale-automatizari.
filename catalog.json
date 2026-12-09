@@ -202,18 +202,30 @@
     "brand": "ERREKA",
     "model": "AM600S",
     "kind": "Placă de comandă",
-    "pdf": "",
+    "pdf": "https://access.erreka.com/wp-content/uploads/2020/11/Manual_cuadro_AM600S.pdf",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraPdfs": [
+      "https://www.paec.es/uploads/productos/documentos/093810_manual-am600-msa-064-06.pdf"
+    ],
+    "photoPages": [
+      "https://access.erreka.com/producto/cuadro-de-maniobras-am600s/"
+    ]
   },
   {
     "id": "erreka-am606s",
     "brand": "ERREKA",
     "model": "AM606S",
     "kind": "Placă de comandă",
-    "pdf": "",
+    "pdf": "https://access.erreka.com/wp-content/uploads/2020/11/Manual_cuadro_AM600S.pdf",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraPdfs": [
+      "https://www.paec.es/uploads/productos/documentos/093810_manual-am600-msa-064-06.pdf"
+    ],
+    "photoPages": [
+      "https://access.erreka.com/en/product/am606s/"
+    ]
   },
   {
     "id": "erreka-clever01",
@@ -968,7 +980,10 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
   },
   {
     "id": "nice-mca2",
@@ -977,7 +992,10 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
   },
   {
     "id": "nice-mca5",
@@ -986,7 +1004,10 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
   },
   {
     "id": "nice-mcu1",
@@ -1013,7 +1034,10 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
   },
   {
     "id": "nice-rba4",
@@ -1022,7 +1046,10 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
   },
   {
     "id": "nice-sna1-a",
@@ -1031,14 +1058,17 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
   },
   {
     "id": "pni-ap800c",
     "brand": "PNI",
     "model": "AP800C",
     "kind": "Sistem de automatizare",
-    "pdf": "",
+    "pdf": "https://mypni.eu/products/6969/download/manuals/EN",
     "photo": "",
     "index": ""
   },
@@ -1056,7 +1086,7 @@
     "brand": "PNI",
     "model": "BPL506D",
     "kind": "Sistem de automatizare",
-    "pdf": "",
+    "pdf": "https://cdn.dedeman.ro/media/catalog/product/fise-tehnice/MDU_6074455_1_ML.pdf",
     "photo": "",
     "index": ""
   },
@@ -1065,7 +1095,7 @@
     "brand": "PNI",
     "model": "BPL506S",
     "kind": "Sistem de automatizare",
-    "pdf": "",
+    "pdf": "https://cdn.dedeman.ro/media/catalog/product/fise-tehnice/MDU_6074455_1_ML.pdf",
     "photo": "",
     "index": ""
   },
