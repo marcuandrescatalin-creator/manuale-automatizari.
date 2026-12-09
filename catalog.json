@@ -228,6 +228,17 @@
     ]
   },
   {
+    "id": "erreka-cat",
+    "brand": "ERREKA",
+    "model": "CAT",
+    "kind": "Motor culisant · manual placă integrată",
+    "pdf": "https://access.erreka.com/mx/descarga/manual-motor-cat/",
+    "photo": "",
+    "index": "",
+    "photoPages": [],
+    "extraPdfs": []
+  },
+  {
     "id": "erreka-clever01",
     "brand": "ERREKA",
     "model": "CLEVER01",
@@ -255,6 +266,65 @@
     "index": ""
   },
   {
+    "id": "erreka-go",
+    "brand": "ERREKA",
+    "model": "GO",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "https://access.erreka.com/wp-content/uploads/2025/03/2025-03-24_GUIA_GO_GOP_MSU-023_01-ES_EN_FR.pdf",
+    "photo": "",
+    "index": "",
+    "photoPages": [],
+    "extraPdfs": []
+  },
+  {
+    "id": "erreka-go-plus",
+    "brand": "ERREKA",
+    "model": "GO PLUS",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "https://access.erreka.com/wp-content/uploads/2025/03/2025-03-24_GUIA_GO_GOP_MSU-023_01-ES_EN_FR.pdf",
+    "photo": "",
+    "index": "",
+    "photoPages": [],
+    "extraPdfs": []
+  },
+  {
+    "id": "erreka-illy",
+    "brand": "ERREKA",
+    "model": "ILLY",
+    "kind": "Denumire solicitată · model de confirmat",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "photoPages": [],
+    "extraPdfs": []
+  },
+  {
+    "id": "erreka-net",
+    "brand": "ERREKA",
+    "model": "NET",
+    "kind": "Barieră · placă AM824SB01",
+    "pdf": "https://access.erreka.com/wp-content/uploads/2020/11/Manual_de_barrera_NET.pdf",
+    "photo": "",
+    "index": "",
+    "photoPages": [
+      "https://www.motordepuerta.com/motores-puertas/accesorios-puertas-parking/cuadros-de-maniobras-accesorios-puertas-parking/"
+    ],
+    "extraPdfs": []
+  },
+  {
+    "id": "erreka-omni",
+    "brand": "ERREKA",
+    "model": "OMNI",
+    "kind": "Barieră cu lanț · manual placă integrată",
+    "pdf": "https://access.erreka.com/en/descarga/manual-barrier-omni/",
+    "photo": "",
+    "index": "",
+    "photoPages": [
+      "https://www.motordepuerta.com/motores-puertas/accesorios-puertas-parking/cuadros-de-maniobras-accesorios-puertas-parking/"
+    ],
+    "extraPdfs": []
+  },
+  {
     "id": "erreka-smart-d201",
     "brand": "ERREKA",
     "model": "SMART-D201",
@@ -262,6 +332,20 @@
     "pdf": "https://access.erreka.com/wp-content/uploads/2020/11/2019-09-19_GUIA_SMART-D201_MSA-114_05-EN-1.pdf",
     "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-smart-d201-instalacion-1024x519.jpg",
     "index": ""
+  },
+  {
+    "id": "erreka-ultra",
+    "brand": "ERREKA",
+    "model": "ULTRA",
+    "kind": "Barieră · placă AP600SB02",
+    "pdf": "https://access.erreka.com/wp-content/uploads/2020/11/Manual_ULTRA_barrier.pdf-Ti%CC%81tle-User-manual-ULTRA-barrier.pdf",
+    "photo": "",
+    "index": "",
+    "photoPages": [
+      "https://repuestos-puertasautomaticas.com/repuestos/repuesto-cuadro-de-maniobras-barrera-ultra-erreka-925.html",
+      "https://www.motordepuerta.com/motores-puertas/accesorios-puertas-parking/cuadros-de-maniobras-accesorios-puertas-parking/"
+    ],
+    "extraPdfs": []
   },
   {
     "id": "erreka-vivo-d203",
@@ -325,6 +409,17 @@
     "pdf": "https://access.erreka.com/en/descarga/manual-vivo-m201-control-board/",
     "photo": "",
     "index": ""
+  },
+  {
+    "id": "erreka-vivo-m204",
+    "brand": "ERREKA",
+    "model": "VIVO-M204",
+    "kind": "Placă de comandă",
+    "pdf": "https://access.erreka.com/en/descarga/quick-installation-guide-vivo-m204-control-panel/",
+    "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-vivo-m204-instalacion-1024x519.jpg",
+    "index": "",
+    "photoPages": [],
+    "extraPdfs": []
   },
   {
     "id": "erreka-vivo-t101",
@@ -716,6 +811,17 @@
       "https://www.temosonline.com/en/automations/electronic/control-boards/",
       "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
     ]
+  },
+  {
+    "id": "motorline-mc20",
+    "brand": "MOTORLINE",
+    "model": "MC20",
+    "kind": "Denumire solicitată · model de confirmat",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "photoPages": [],
+    "extraPdfs": []
   },
   {
     "id": "motorline-mc50",
