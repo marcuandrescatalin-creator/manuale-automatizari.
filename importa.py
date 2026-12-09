@@ -21,7 +21,7 @@ def fetch(url):
             data.extend(chunk)
             if len(data)>limit: raise ValueError('File exceeds 25 MiB')
         return bytes(data)
-@lru_cache(maxsize=32)
+@lru_cache(maxsize=128)
 def page_html(url):
     return fetch(url)
 def links(url,model):
@@ -29,7 +29,11 @@ def links(url,model):
     for a in soup.find_all('a',href=True):
         href=urljoin(url,a['href'])
         label=a.get_text(' ',strip=True)
-        if urlsplit(href).scheme=='https' and ('.pdf' in unquote(href).lower() or '/files/' in href or '/descarga/' in href) and match(model,label+' '+unquote(href)):
+        parent=a.parent.get_text(' ',strip=True) if a.parent else ''
+        context=parent if len(parent)<300 else ''
+        decoded=unquote(href).lower()
+        is_document=any(k in decoded for k in ('.pdf','/files/','/descarga/','attachments.getfile','/download/manuals/','/media/document/'))
+        if urlsplit(href).scheme=='https' and is_document and match(model,label+' '+context+' '+unquote(href)):
             yield href
 def photos(url,e):
     soup=BeautifulSoup(page_html(url),'html.parser')
@@ -44,6 +48,7 @@ def photos(url,e):
             name=unquote(urlsplit(href).path.rsplit('/',1)[-1])
             # Only exact model identifiers in the source itself; no generic first image.
             if not (match(model,alt) or match(model,name)): continue
+            if 'Placă' in e['kind'] and re.search(r'(?i)motor|operator|kit|gearbox|motoreductor',alt+' '+name) and not re.search(r'(?i)board|pcb|panel|placa|central|cuadro|steuerung|scheda|carte|centrala|control',alt+' '+name): continue
             # Do not silently substitute another model's photograph.
             conflicts=[other['model'] for other in catalog if other['brand']==e['brand'] and other['model']!=model and len(other['model'])>len(model) and match(other['model'],alt+' '+name)]
             if conflicts: continue
@@ -67,7 +72,7 @@ def one(e):
             if not raw.startswith(b'%PDF'): raise ValueError('Not a PDF')
             with fitz.open(stream=raw,filetype='pdf') as d:
                 if d.needs_pass or not len(d): raise ValueError('Unreadable PDF')
-                sample='\n'.join(d[i].get_text() for i in range(min(8,len(d))))
+                sample='\n'.join(d[i].get_text() for i in range(min(20,len(d))))
                 if not match(e['model'],sample): raise ValueError('Model not found in first 8 pages')
                 pages=len(d)
             (dest/'manual.pdf').write_bytes(raw)
