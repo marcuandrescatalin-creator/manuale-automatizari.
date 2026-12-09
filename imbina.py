@@ -39,4 +39,13 @@ for e in catalog:
 if not (site/'pdfjs/build/pdf.mjs').exists() and (previous/'pdfjs/build/pdf.mjs').exists():
     shutil.copytree(previous/'pdfjs',site/'pdfjs',dirs_exist_ok=True)
 (site/'data.js').write_text('window.CATALOG = '+json.dumps(result,ensure_ascii=False)+';\n',encoding='utf-8')
+# Embed the catalog in the HTML itself, so cached data.js cannot show an older list.
+html=site/'index.html'
+markup=html.read_text(encoding='utf-8')
+payload=json.dumps(result,ensure_ascii=True).replace('<','\\u003c')
+marker='<script src="data.js"></script>'
+if marker not in markup: raise ValueError('Catalog script marker missing')
+html.write_text(markup.replace(marker,'<script>window.CATALOG = '+payload+';</script>',1),encoding='utf-8')
+from collections import Counter
+print('Counts by brand:',dict(Counter(r['brand'] for r in result)))
 print('Catalog:',len(result),'PDF:',sum(bool(r['pages']) for r in result),'Photos:',sum(bool(r['image']) for r in result))
