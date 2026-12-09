@@ -1,5 +1,100 @@
 [
   {
+    "id": "bft-alcor-ac-a",
+    "brand": "BFT",
+    "model": "ALCOR AC A",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-alena-acl2",
+    "brand": "BFT",
+    "model": "ALENA ACL2",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-alena-sw2",
+    "brand": "BFT",
+    "model": "ALENA SW2",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-alpha-bom",
+    "brand": "BFT",
+    "model": "ALPHA BOM",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-csb-extreme",
+    "brand": "BFT",
+    "model": "CSB EXTREME",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
     "id": "bft-csb-xt",
     "brand": "BFT",
     "model": "CSB XT",
@@ -10,11 +105,106 @@
     "extraIndexes": [
       "https://www.bftautomationuk.com/resources/instruction-manuals.html",
       "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
-      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
     ],
     "photoPages": [
       "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html"
     ]
+  },
+  {
+    "id": "bft-elba",
+    "brand": "BFT",
+    "model": "ELBA",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-giotto-30-bt",
+    "brand": "BFT",
+    "model": "GIOTTO 30 BT",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "bft-giotto-60s-bt",
+    "brand": "BFT",
+    "model": "GIOTTO 60S BT",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "bft-giotto-60u-bt",
+    "brand": "BFT",
+    "model": "GIOTTO 60U BT",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "bft-giotto-ultra-bt-a36",
+    "brand": "BFT",
+    "model": "GIOTTO ULTRA BT A36",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "bft-giotto-ultra-bt-b36",
+    "brand": "BFT",
+    "model": "GIOTTO ULTRA BT B36",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": []
   },
   {
     "id": "bft-hamal",
@@ -27,10 +217,87 @@
     "extraIndexes": [
       "https://www.bftautomationuk.com/resources/instruction-manuals.html",
       "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
-      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
     ],
     "photoPages": [
       "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html"
+    ]
+  },
+  {
+    "id": "bft-hamal-400",
+    "brand": "BFT",
+    "model": "HAMAL 400",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-hamal-600",
+    "brand": "BFT",
+    "model": "HAMAL 600",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-hamal-bt",
+    "brand": "BFT",
+    "model": "HAMAL BT",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-hamal-sl1",
+    "brand": "BFT",
+    "model": "HAMAL SL1",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
     ]
   },
   {
@@ -44,7 +311,46 @@
     "extraIndexes": [
       "https://www.bftautomationuk.com/resources/instruction-manuals.html",
       "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
-      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ]
+  },
+  {
+    "id": "bft-leo-b-cbb-l02",
+    "brand": "BFT",
+    "model": "LEO B CBB L02",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-libra-ul-r",
+    "brand": "BFT",
+    "model": "LIBRA UL R",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
     ]
   },
   {
@@ -58,11 +364,76 @@
     "extraIndexes": [
       "https://www.bftautomationuk.com/resources/instruction-manuals.html",
       "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
-      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
     ],
     "photoPages": [
       "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html"
     ]
+  },
+  {
+    "id": "bft-luna-ac-b",
+    "brand": "BFT",
+    "model": "LUNA AC B",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-maxima-ultra-35",
+    "brand": "BFT",
+    "model": "MAXIMA ULTRA 35",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "bft-maxima-ultra-36",
+    "brand": "BFT",
+    "model": "MAXIMA ULTRA 36",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "bft-maxima-ultra-68",
+    "brand": "BFT",
+    "model": "MAXIMA ULTRA 68",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": []
   },
   {
     "id": "bft-merak-ares",
@@ -75,7 +446,8 @@
     "extraIndexes": [
       "https://www.bftautomationuk.com/resources/instruction-manuals.html",
       "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
-      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
     ],
     "photoPages": [
       "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html"
@@ -92,11 +464,99 @@
     "extraIndexes": [
       "https://www.bftautomationuk.com/resources/instruction-manuals.html",
       "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
-      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
     ],
     "photoPages": [
       "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html"
     ]
+  },
+  {
+    "id": "bft-merak-bm6",
+    "brand": "BFT",
+    "model": "MERAK BM6",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-merak-bm8",
+    "brand": "BFT",
+    "model": "MERAK BM8",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-merak-bt-a",
+    "brand": "BFT",
+    "model": "MERAK BT A",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-michelangelo-60",
+    "brand": "BFT",
+    "model": "MICHELANGELO 60",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "bft-michelangelo-80",
+    "brand": "BFT",
+    "model": "MICHELANGELO 80",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": []
   },
   {
     "id": "bft-perseo-cbe",
@@ -109,7 +569,8 @@
     "extraIndexes": [
       "https://www.bftautomationuk.com/resources/instruction-manuals.html",
       "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
-      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
     ],
     "photoPages": [
       "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html"
@@ -126,7 +587,46 @@
     "extraIndexes": [
       "https://www.bftautomationuk.com/resources/instruction-manuals.html",
       "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
-      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ]
+  },
+  {
+    "id": "bft-shyra-ac",
+    "brand": "BFT",
+    "model": "SHYRA AC",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-shyra-f",
+    "brand": "BFT",
+    "model": "SHYRA F",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
     ]
   },
   {
@@ -140,7 +640,8 @@
     "extraIndexes": [
       "https://www.bftautomationuk.com/resources/instruction-manuals.html",
       "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
-      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
     ],
     "photoPages": [
       "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html"
@@ -160,10 +661,68 @@
     "extraIndexes": [
       "https://www.bftautomationuk.com/resources/instruction-manuals.html",
       "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
-      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
     ],
     "photoPages": [
       "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html"
+    ]
+  },
+  {
+    "id": "bft-thalia",
+    "brand": "BFT",
+    "model": "THALIA",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-thalia-bt-a80",
+    "brand": "BFT",
+    "model": "THALIA BT A80",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-thalia-bt-a80-duo",
+    "brand": "BFT",
+    "model": "THALIA BT A80 DUO",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
     ]
   },
   {
@@ -177,7 +736,8 @@
     "extraIndexes": [
       "https://www.bftautomationuk.com/resources/instruction-manuals.html",
       "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
-      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
     ],
     "extraPdfs": [
       "https://www.bftautomationuk.com/files/42/All-instruction-manuals/71/Thalia-L---Instruction-manual.pdf"
@@ -194,7 +754,65 @@
     "extraIndexes": [
       "https://www.bftautomationuk.com/resources/instruction-manuals.html",
       "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
-      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ]
+  },
+  {
+    "id": "bft-vega-bt-a",
+    "brand": "BFT",
+    "model": "VEGA BT A",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-zara-bt-a80",
+    "brand": "BFT",
+    "model": "ZARA BT A80",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ]
+  },
+  {
+    "id": "bft-zara-bt-l2",
+    "brand": "BFT",
+    "model": "ZARA BT L2",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html",
+      "https://bftgateopeners.com/store/manuals"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
+      "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
     ]
   },
   {
@@ -209,7 +827,11 @@
       "https://www.paec.es/uploads/productos/documentos/093810_manual-am600-msa-064-06.pdf"
     ],
     "photoPages": [
-      "https://access.erreka.com/producto/cuadro-de-maniobras-am600s/"
+      "https://access.erreka.com/producto/cuadro-de-maniobras-am600s/",
+      "https://access.erreka.com/en/product/am600s/"
+    ],
+    "extraIndexes": [
+      "https://access.erreka.com/en/product/am600s/"
     ]
   },
   {
@@ -224,6 +846,9 @@
       "https://www.paec.es/uploads/productos/documentos/093810_manual-am600-msa-064-06.pdf"
     ],
     "photoPages": [
+      "https://access.erreka.com/en/product/am606s/"
+    ],
+    "extraIndexes": [
       "https://access.erreka.com/en/product/am606s/"
     ]
   },
@@ -245,7 +870,13 @@
     "kind": "Placă de comandă",
     "pdf": "https://access.erreka.com/en/descarga/user-manual-clever01/",
     "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-clever01-instalacion-1024x519.jpg",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://access.erreka.com/en/product/clever01/"
+    ],
+    "photoPages": [
+      "https://access.erreka.com/en/product/clever01/"
+    ]
   },
   {
     "id": "erreka-clever03",
@@ -254,7 +885,13 @@
     "kind": "Placă de comandă",
     "pdf": "https://access.erreka.com/en/descarga/clever03-xxxx/",
     "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-clever03-instalacion-1024x519.jpg",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://access.erreka.com/en/product/clever03/"
+    ],
+    "photoPages": [
+      "https://access.erreka.com/en/product/clever03/"
+    ]
   },
   {
     "id": "erreka-epeb",
@@ -264,6 +901,17 @@
     "pdf": "https://access.erreka.com/wp-content/uploads/2020/11/Manual_instrucciones_cuadro_EPEB-EPEB-PAL.pdf",
     "photo": "",
     "index": ""
+  },
+  {
+    "id": "erreka-epeb-pal",
+    "brand": "ERREKA",
+    "model": "EPEB-PAL",
+    "kind": "Placă de comandă",
+    "pdf": "https://access.erreka.com/wp-content/uploads/2020/11/Manual_instrucciones_cuadro_EPEB-EPEB-PAL.pdf",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [],
+    "photoPages": []
   },
   {
     "id": "erreka-go",
@@ -331,7 +979,13 @@
     "kind": "Placă de comandă",
     "pdf": "https://access.erreka.com/wp-content/uploads/2020/11/2019-09-19_GUIA_SMART-D201_MSA-114_05-EN-1.pdf",
     "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-smart-d201-instalacion-1024x519.jpg",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://access.erreka.com/en/product/smart-d201/"
+    ],
+    "photoPages": [
+      "https://access.erreka.com/en/product/smart-d201/"
+    ]
   },
   {
     "id": "erreka-ultra",
@@ -348,13 +1002,49 @@
     "extraPdfs": []
   },
   {
+    "id": "erreka-vivo-d102",
+    "brand": "ERREKA",
+    "model": "VIVO-D102",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://access.erreka.com/en/product/vivo-d102/"
+    ],
+    "photoPages": [
+      "https://access.erreka.com/en/product/vivo-d102/"
+    ]
+  },
+  {
+    "id": "erreka-vivo-d103",
+    "brand": "ERREKA",
+    "model": "VIVO-D103",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://access.erreka.com/en/product/vivo-d103/"
+    ],
+    "photoPages": [
+      "https://access.erreka.com/en/product/vivo-d103/"
+    ]
+  },
+  {
     "id": "erreka-vivo-d203",
     "brand": "ERREKA",
     "model": "VIVO-D203",
     "kind": "Placă de comandă",
     "pdf": "https://access.erreka.com/wp-content/uploads/2020/11/Quick_installation_guide_VIVO-D203_control_panel.pdf.pdf",
     "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-vivo-d203-instalacion-1024x519.jpg",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://access.erreka.com/en/product/vivo-d203/"
+    ],
+    "photoPages": [
+      "https://access.erreka.com/en/product/vivo-d203/"
+    ]
   },
   {
     "id": "erreka-vivo-i103",
@@ -381,7 +1071,13 @@
     "kind": "Placă de comandă",
     "pdf": "https://access.erreka.com/en/descarga/quick-installation-guide-vivo-i204-control-panel/",
     "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-vivo-I204-instalacion-1024x519.jpg",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://access.erreka.com/en/product/vivo-i204/"
+    ],
+    "photoPages": [
+      "https://access.erreka.com/en/product/vivo-i204/"
+    ]
   },
   {
     "id": "erreka-vivo-m101",
@@ -399,7 +1095,13 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-vivo-m101pt-instalacion-1024x519.jpg",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://access.erreka.com/en/product/vivo-m101pt/"
+    ],
+    "photoPages": [
+      "https://access.erreka.com/en/product/vivo-m101pt/"
+    ]
   },
   {
     "id": "erreka-vivo-m201",
@@ -411,6 +1113,36 @@
     "index": ""
   },
   {
+    "id": "erreka-vivo-m202",
+    "brand": "ERREKA",
+    "model": "VIVO-M202",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://access.erreka.com/en/product/vivo-m202/"
+    ],
+    "photoPages": [
+      "https://access.erreka.com/en/product/vivo-m202/"
+    ]
+  },
+  {
+    "id": "erreka-vivo-m203",
+    "brand": "ERREKA",
+    "model": "VIVO-M203",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://access.erreka.com/en/product/vivo-m203/"
+    ],
+    "photoPages": [
+      "https://access.erreka.com/en/product/vivo-m203/"
+    ]
+  },
+  {
     "id": "erreka-vivo-m204",
     "brand": "ERREKA",
     "model": "VIVO-M204",
@@ -418,8 +1150,13 @@
     "pdf": "https://access.erreka.com/en/descarga/quick-installation-guide-vivo-m204-control-panel/",
     "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-vivo-m204-instalacion-1024x519.jpg",
     "index": "",
-    "photoPages": [],
-    "extraPdfs": []
+    "photoPages": [
+      "https://access.erreka.com/en/product/vivo-m204/"
+    ],
+    "extraPdfs": [],
+    "extraIndexes": [
+      "https://access.erreka.com/en/product/vivo-m204/"
+    ]
   },
   {
     "id": "erreka-vivo-t101",
@@ -428,7 +1165,13 @@
     "kind": "Placă de comandă",
     "pdf": "https://access.erreka.com/en/descarga/quick-installation-guide-vivo-t101/",
     "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-vivo-T101-instalacion-1024x519.jpg",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://access.erreka.com/en/product/vivo-t101/"
+    ],
+    "photoPages": [
+      "https://access.erreka.com/en/product/vivo-t101/"
+    ]
   },
   {
     "id": "faac-410-mps",
@@ -473,6 +1216,23 @@
     ]
   },
   {
+    "id": "faac-578d",
+    "brand": "FAAC",
+    "model": "578D",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.faac.se/manuals.html",
+      "https://www.faac.co.uk/accessories-and-control-boards/control-boards?Page=2",
+      "https://www.faac.co.uk/accessories-and-control-boards/control-boards/for-sliding-gates/faac-578d-control-board"
+    ],
+    "photoPages": [
+      "https://www.faac.co.uk/accessories-and-control-boards/control-boards/for-sliding-gates/faac-578d-control-board"
+    ]
+  },
+  {
     "id": "faac-596-615-bpr",
     "brand": "FAAC",
     "model": "596/615 BPR",
@@ -487,6 +1247,23 @@
     ]
   },
   {
+    "id": "faac-615bpr",
+    "brand": "FAAC",
+    "model": "615BPR",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.faac.se/manuals.html",
+      "https://www.faac.co.uk/accessories-and-control-boards/control-boards?Page=2",
+      "https://www.faac.co.uk/accessories-and-control-boards/control-boards/for-barriers"
+    ],
+    "photoPages": [
+      "https://www.faac.co.uk/accessories-and-control-boards/control-boards/for-barriers"
+    ]
+  },
+  {
     "id": "faac-624-bld",
     "brand": "FAAC",
     "model": "624 BLD",
@@ -498,6 +1275,23 @@
       "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
       "https://www.faaconline.fr/faac-documentation-technique/",
       "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
+  },
+  {
+    "id": "faac-740d",
+    "brand": "FAAC",
+    "model": "740D",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.faac.se/manuals.html",
+      "https://www.faac.co.uk/accessories-and-control-boards/control-boards?Page=2",
+      "https://www.faac.co.uk/accessories-and-control-boards/control-boards/for-sliding-gates/faac-740d-control-board"
+    ],
+    "photoPages": [
+      "https://www.faac.co.uk/accessories-and-control-boards/control-boards/for-sliding-gates/faac-740d-control-board"
     ]
   },
   {
@@ -526,6 +1320,23 @@
       "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
       "https://www.faaconline.fr/faac-documentation-technique/",
       "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
+  },
+  {
+    "id": "faac-884t",
+    "brand": "FAAC",
+    "model": "884T",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.faac.se/manuals.html",
+      "https://www.faac.co.uk/accessories-and-control-boards/control-boards?Page=2",
+      "https://www.faac.co.uk/accessories-and-control-boards/control-boards/for-sliding-gates/e844-3ph-control-board"
+    ],
+    "photoPages": [
+      "https://www.faac.co.uk/accessories-and-control-boards/control-boards/for-sliding-gates/e844-3ph-control-board"
     ]
   },
   {
@@ -767,6 +1578,20 @@
     ]
   },
   {
+    "id": "motorline-mc1",
+    "brand": "MOTORLINE",
+    "model": "MC1",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc1_es.pdf",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [],
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://tronicline.com/categoria-produto/centrais-eletronicas/"
+    ]
+  },
+  {
     "id": "motorline-mc2",
     "brand": "MOTORLINE",
     "model": "MC2",
@@ -782,6 +1607,20 @@
       "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
       "https://www.temosonline.com/en/automations/electronic/control-boards/",
       "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
+  },
+  {
+    "id": "motorline-mc4-evo",
+    "brand": "MOTORLINE",
+    "model": "MC4 EVO",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [],
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://tronicline.com/categoria-produto/centrais-eletronicas/"
     ]
   },
   {
@@ -822,6 +1661,20 @@
     "index": "",
     "photoPages": [],
     "extraPdfs": []
+  },
+  {
+    "id": "motorline-mc41sp",
+    "brand": "MOTORLINE",
+    "model": "MC41SP",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [],
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://tronicline.com/categoria-produto/centrais-eletronicas/"
+    ]
   },
   {
     "id": "motorline-mc50",
@@ -922,6 +1775,20 @@
     ]
   },
   {
+    "id": "motorline-mc65ip",
+    "brand": "MOTORLINE",
+    "model": "MC65IP",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc65_en.pdf",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [],
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://tronicline.com/categoria-produto/centrais-eletronicas/"
+    ]
+  },
+  {
     "id": "motorline-mc70",
     "brand": "MOTORLINE",
     "model": "MC70",
@@ -933,6 +1800,34 @@
       "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
       "https://www.temosonline.com/en/automations/electronic/control-boards/",
       "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
+  },
+  {
+    "id": "motorline-mc70-evo",
+    "brand": "MOTORLINE",
+    "model": "MC70 EVO",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [],
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://tronicline.com/categoria-produto/centrais-eletronicas/"
+    ]
+  },
+  {
+    "id": "motorline-mc75",
+    "brand": "MOTORLINE",
+    "model": "MC75",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc75_pt.pdf",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [],
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://tronicline.com/categoria-produto/centrais-eletronicas/"
     ]
   },
   {
@@ -950,6 +1845,34 @@
     ]
   },
   {
+    "id": "motorline-mc90bl-br",
+    "brand": "MOTORLINE",
+    "model": "MC90BL-BR",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc90bl-br_pt.pdf",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [],
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://tronicline.com/categoria-produto/centrais-eletronicas/"
+    ]
+  },
+  {
+    "id": "motorline-mc90bl-br-sig-zum",
+    "brand": "MOTORLINE",
+    "model": "MC90BL-BR-SIG-ZUM",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc90bl-br-sig-zum_en.pdf",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [],
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://tronicline.com/categoria-produto/centrais-eletronicas/"
+    ]
+  },
+  {
     "id": "motorline-mc91bl-sc",
     "brand": "MOTORLINE",
     "model": "MC91BL-SC",
@@ -961,6 +1884,48 @@
       "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
       "https://www.temosonline.com/en/automations/electronic/control-boards/",
       "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
+  },
+  {
+    "id": "motorline-mc101",
+    "brand": "MOTORLINE",
+    "model": "MC101",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [],
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://tronicline.com/categoria-produto/centrais-eletronicas/"
+    ]
+  },
+  {
+    "id": "motorline-mc230",
+    "brand": "MOTORLINE",
+    "model": "MC230",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [],
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://tronicline.com/categoria-produto/centrais-eletronicas/"
+    ]
+  },
+  {
+    "id": "motorline-mc400",
+    "brand": "MOTORLINE",
+    "model": "MC400",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [],
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://tronicline.com/categoria-produto/centrais-eletronicas/"
     ]
   },
   {
@@ -978,6 +1943,20 @@
     ]
   },
   {
+    "id": "motorline-mc410stk",
+    "brand": "MOTORLINE",
+    "model": "MC410STK",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [],
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://tronicline.com/categoria-produto/centrais-eletronicas/"
+    ]
+  },
+  {
     "id": "motorline-mc415",
     "brand": "MOTORLINE",
     "model": "MC415",
@@ -992,6 +1971,105 @@
     ]
   },
   {
+    "id": "motorline-mca",
+    "brand": "MOTORLINE",
+    "model": "MCA",
+    "kind": "Placă de comandă",
+    "pdf": "https://www.motorline.pt/download/manuais/eletronica/mca_pt.pdf",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [],
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://tronicline.com/categoria-produto/centrais-eletronicas/"
+    ]
+  },
+  {
+    "id": "nice-a6f",
+    "brand": "NICE",
+    "model": "A6F",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
+  },
+  {
+    "id": "nice-a60",
+    "brand": "NICE",
+    "model": "A60",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
+  },
+  {
+    "id": "nice-a400",
+    "brand": "NICE",
+    "model": "A400",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
+  },
+  {
+    "id": "nice-a500",
+    "brand": "NICE",
+    "model": "A500",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
+  },
+  {
+    "id": "nice-a824",
+    "brand": "NICE",
+    "model": "A824",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
+  },
+  {
     "id": "nice-a924",
     "brand": "NICE",
     "model": "A924",
@@ -1002,6 +2080,28 @@
     "extraPdfs": [
       "https://docs.niceforyou.ru/wp-content/uploads/2022/12/A924.pdf",
       "https://bayi.niceforyou.com.tr/media/document/kullanim_klavuzlari/a924---sumo-kullan%C4%B1m-k%C4%B1lavuzu_20220420152420.pdf"
+    ],
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
+  },
+  {
+    "id": "nice-bcu-r10",
+    "brand": "NICE",
+    "model": "BCU R10",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
     ]
   },
   {
@@ -1014,7 +2114,149 @@
     "index": "",
     "extraPdfs": [
       "https://docs.niceforyou.ru/wp-content/uploads/2023/11/dpro500.pdf"
+    ],
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
     ]
+  },
+  {
+    "id": "nice-dpro924",
+    "brand": "NICE",
+    "model": "DPRO924",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
+  },
+  {
+    "id": "nice-l9bar",
+    "brand": "NICE",
+    "model": "L9BAR",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "nice-lbarr10",
+    "brand": "NICE",
+    "model": "LBARR10",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "nice-m3bar",
+    "brand": "NICE",
+    "model": "M3BAR",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "nice-m3barr10",
+    "brand": "NICE",
+    "model": "M3BARR10",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "nice-m5bar",
+    "brand": "NICE",
+    "model": "M5BAR",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "nice-m5barr10",
+    "brand": "NICE",
+    "model": "M5BARR10",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "nice-m7bar",
+    "brand": "NICE",
+    "model": "M7BAR",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "nice-m7barr10",
+    "brand": "NICE",
+    "model": "M7BARR10",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": []
   },
   {
     "id": "nice-mc200",
@@ -1023,7 +2265,29 @@
     "kind": "Placă de comandă",
     "pdf": "https://www.niceforyou.com/sites/default/files/upload/manuals/is0609b00mm.pdf",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
+  },
+  {
+    "id": "nice-mc424",
+    "brand": "NICE",
+    "model": "MC424",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
   },
   {
     "id": "nice-mc424l",
@@ -1032,7 +2296,29 @@
     "kind": "Placă de comandă",
     "pdf": "https://www.niceforyou.com/sites/default/files/upload/manuals/idv0619a00en.pdf",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
+  },
+  {
+    "id": "nice-mc424r10",
+    "brand": "NICE",
+    "model": "MC424R10",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
   },
   {
     "id": "nice-mc800",
@@ -1041,7 +2327,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://www.niceforyou.com/sites/default/files/upload/manuals/IS0544C00EN.pdf",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
   },
   {
     "id": "nice-mc824h",
@@ -1050,7 +2341,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://www.nice.com.ro/image/data/Centrale%20de%20comanda/MC824H/IST269R02_MC824H_R000.pdf",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
   },
   {
     "id": "nice-mc824hr",
@@ -1062,6 +2358,28 @@
     "index": "",
     "extraPdfs": [
       "https://www.niceforyou.com/sites/default/files/upload/manuals/idv0133a01en.pdf"
+    ],
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
+  },
+  {
+    "id": "nice-mc824hr10",
+    "brand": "NICE",
+    "model": "MC824HR10",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
     ]
   },
   {
@@ -1077,6 +2395,11 @@
     ],
     "photoPages": [
       "https://nice.ro/centrala-de-comanda-pentru-automatizarile-nice-moonclever-mc824l.html"
+    ],
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
     ]
   },
   {
@@ -1089,6 +2412,11 @@
     "index": "",
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb"
+    ],
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
     ]
   },
   {
@@ -1099,6 +2427,28 @@
     "pdf": "",
     "photo": "",
     "index": "",
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ],
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
+  },
+  {
+    "id": "nice-mca2r10",
+    "brand": "NICE",
+    "model": "MCA2R10",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb"
     ]
@@ -1113,6 +2463,11 @@
     "index": "",
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb"
+    ],
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
     ]
   },
   {
@@ -1122,7 +2477,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
   },
   {
     "id": "nice-mcu2",
@@ -1131,7 +2491,80 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
+  },
+  {
+    "id": "nice-ndcc1000",
+    "brand": "NICE",
+    "model": "NDCC1000",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
+  },
+  {
+    "id": "nice-ndcc2000",
+    "brand": "NICE",
+    "model": "NDCC2000",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
+  },
+  {
+    "id": "nice-oga1",
+    "brand": "NICE",
+    "model": "OGA1",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
+  },
+  {
+    "id": "nice-poa3",
+    "brand": "NICE",
+    "model": "POA3",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
   },
   {
     "id": "nice-rba2",
@@ -1145,7 +2578,11 @@
       "https://fortamigo.com/sliding-gates/nice-rba2-control-unit-for-nice-robus-rb350-sliding-gate-operators"
     ],
     "extraPdfs": [],
-    "extraIndexes": []
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
   },
   {
     "id": "nice-rba2-a",
@@ -1161,7 +2598,10 @@
       "https://www.systems4you.com/en/Control-unit-Nice-RBA2-A"
     ],
     "extraIndexes": [
-      "https://pilociki.pl/pl/p/Centrala-Nice-RBA2A-do-napedu-Robus-RB350/3496"
+      "https://pilociki.pl/pl/p/Centrala-Nice-RBA2A-do-napedu-Robus-RB350/3496",
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
     ]
   },
   {
@@ -1179,7 +2619,11 @@
     "photoPages": [
       "https://www.nicegateautomation.co.nz/product/nice-robus-rba3-control-board/"
     ],
-    "extraIndexes": []
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
   },
   {
     "id": "nice-rba3-a",
@@ -1191,7 +2635,11 @@
     "index": "",
     "extraPdfs": [],
     "photoPages": [],
-    "extraIndexes": []
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
   },
   {
     "id": "nice-rba3-b",
@@ -1203,7 +2651,11 @@
     "index": "",
     "extraPdfs": [],
     "photoPages": [],
-    "extraIndexes": []
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
   },
   {
     "id": "nice-rba3-c",
@@ -1219,7 +2671,11 @@
     "photoPages": [
       "https://www.remote-control-esma.com/central-nice-rba3-c/"
     ],
-    "extraIndexes": []
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
   },
   {
     "id": "nice-rba3-hs",
@@ -1235,7 +2691,11 @@
     "photoPages": [
       "https://nice.store.ro/p/unitate-de-schimb-nice-rba3-hs-pentru-rb250hs-si-rb500hs/"
     ],
-    "extraIndexes": []
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
   },
   {
     "id": "nice-rba3hsr10",
@@ -1248,7 +2708,10 @@
     "extraPdfs": [],
     "photoPages": [],
     "extraIndexes": [
-      "https://fortamigo.com/components-for-sliding-gates/spare-parts-for-the-nice-robus-rb250hs-drive-rb250hsr10"
+      "https://fortamigo.com/components-for-sliding-gates/spare-parts-for-the-nice-robus-rb250hs-drive-rb250hsr10",
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
     ]
   },
   {
@@ -1264,7 +2727,11 @@
       "https://www.habitat-automatisme.com/pieces-detachees/accessoires-commande/logique-commande/nice/logique-de-commande-nice-sprba3r10.html",
       "https://saver.sk/en/sliding-gate-operator-spare-parts/nice-rba3r10-control-unit-for-robus-400-600-1000-and-run-1500"
     ],
-    "extraIndexes": []
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
   },
   {
     "id": "nice-rba4",
@@ -1278,7 +2745,11 @@
       "https://www.systems4you.com/en/Control-unit-Nice-RBA4"
     ],
     "extraPdfs": [],
-    "extraIndexes": []
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
   },
   {
     "id": "nice-rba4-a",
@@ -1292,7 +2763,145 @@
     "photoPages": [
       "https://www.remote-control-esma.com/nice-rba4-a-control-panel/"
     ],
-    "extraIndexes": []
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
+  },
+  {
+    "id": "nice-roa3",
+    "brand": "NICE",
+    "model": "ROA3",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
+  },
+  {
+    "id": "nice-roa37",
+    "brand": "NICE",
+    "model": "ROA37",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
+  },
+  {
+    "id": "nice-roa38",
+    "brand": "NICE",
+    "model": "ROA38",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
+  },
+  {
+    "id": "nice-roa39",
+    "brand": "NICE",
+    "model": "ROA39",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
+  },
+  {
+    "id": "nice-roa40",
+    "brand": "NICE",
+    "model": "ROA40",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
+  },
+  {
+    "id": "nice-roa41",
+    "brand": "NICE",
+    "model": "ROA41",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
+  },
+  {
+    "id": "nice-s-bar",
+    "brand": "NICE",
+    "model": "S-BAR",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "nice-sia20",
+    "brand": "NICE",
+    "model": "SIA20",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
   },
   {
     "id": "nice-sna1-a",
@@ -1302,6 +2911,90 @@
     "pdf": "",
     "photo": "",
     "index": "",
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ],
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ]
+  },
+  {
+    "id": "nice-soa2",
+    "brand": "NICE",
+    "model": "SOA2",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": [
+      "https://www.nice.store.ro/c/piese-de-schimb"
+    ]
+  },
+  {
+    "id": "nice-wide-l",
+    "brand": "NICE",
+    "model": "WIDE-L",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "nice-wide-m",
+    "brand": "NICE",
+    "model": "WIDE-M",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "nice-wide-s",
+    "brand": "NICE",
+    "model": "WIDE-S",
+    "kind": "Barieră · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "nice-xba3hf",
+    "brand": "NICE",
+    "model": "XBA3HF",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
+      "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+    ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb"
     ]
@@ -1325,6 +3018,21 @@
     "index": ""
   },
   {
+    "id": "pni-ap1000",
+    "brand": "PNI",
+    "model": "AP1000",
+    "kind": "Sistem de automatizare · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.pni.ro/sisteme-securitate/automatizari-porti-si-usi.html",
+      "https://www.pni.ro/sisteme-securitate/automatizari-porti-si-usi/porti-batante.html",
+      "https://www.pni.ro/sisteme-securitate/automatizari-porti-si-usi/porti-autoportante.html"
+    ],
+    "photoPages": []
+  },
+  {
     "id": "pni-bpl506d",
     "brand": "PNI",
     "model": "BPL506D",
@@ -1343,6 +3051,36 @@
     "index": ""
   },
   {
+    "id": "pni-mab90",
+    "brand": "PNI",
+    "model": "MAB90",
+    "kind": "Sistem de automatizare · manual placă integrată",
+    "pdf": "",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.pni.ro/sisteme-securitate/automatizari-porti-si-usi.html",
+      "https://www.pni.ro/sisteme-securitate/automatizari-porti-si-usi/porti-batante.html",
+      "https://www.pni.ro/sisteme-securitate/automatizari-porti-si-usi/porti-autoportante.html"
+    ],
+    "photoPages": []
+  },
+  {
+    "id": "pni-mab200",
+    "brand": "PNI",
+    "model": "MAB200",
+    "kind": "Sistem de automatizare · manual placă integrată",
+    "pdf": "https://www.mypni.eu/products/6602/download/manuals/EU",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.pni.ro/sisteme-securitate/automatizari-porti-si-usi.html",
+      "https://www.pni.ro/sisteme-securitate/automatizari-porti-si-usi/porti-batante.html",
+      "https://www.pni.ro/sisteme-securitate/automatizari-porti-si-usi/porti-autoportante.html"
+    ],
+    "photoPages": []
+  },
+  {
     "id": "pni-mab300",
     "brand": "PNI",
     "model": "MAB300",
@@ -1359,5 +3097,20 @@
     "pdf": "",
     "photo": "",
     "index": ""
+  },
+  {
+    "id": "pni-map130",
+    "brand": "PNI",
+    "model": "MAP130",
+    "kind": "Motor · manual placă integrată",
+    "pdf": "https://www.mypni.eu/products/6601/download/manuals/EU2",
+    "photo": "",
+    "index": "",
+    "extraIndexes": [
+      "https://www.pni.ro/sisteme-securitate/automatizari-porti-si-usi.html",
+      "https://www.pni.ro/sisteme-securitate/automatizari-porti-si-usi/porti-batante.html",
+      "https://www.pni.ro/sisteme-securitate/automatizari-porti-si-usi/porti-autoportante.html"
+    ],
+    "photoPages": []
   }
 ]
