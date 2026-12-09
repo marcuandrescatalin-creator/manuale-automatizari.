@@ -1,0 +1,75 @@
+name: Publicare manuale
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'catalog.json'
+      - 'importa.py'
+      - 'site/**'
+      - '.github/workflows/pages.yml'
+      - 'package.json'
+      - 'requirements.txt'
+      - 'copiaza-cititor.mjs'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publica site-ul dupa verificarea materialelor si a drepturilor de redistribuire'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install -r requirements.txt
+      - run: npm install --no-audit --no-fund
+      - run: npm run build
+      - name: Raport import
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raport-import
+          path: raport-import.json
+          if-no-files-found: warn
+      - name: Pachet pentru verificare
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-verificare
+          path: site/
+          retention-days: 7
+      - name: Check at least one local manual
+        if: ${{ inputs.publish == true }}
+        run: python -c "import json; assert any(x['pdf'].startswith('imported') for x in json.load(open('raport-import.json'))), 'No manuals imported'"
+      - name: Configure Pages
+        if: ${{ inputs.publish == true }}
+        uses: actions/configure-pages@v5
+      - name: Upload Pages
+        if: ${{ inputs.publish == true }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/
+  deploy:
+    if: ${{ inputs.publish == true }}
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
