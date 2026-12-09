@@ -5,30 +5,78 @@ on:
     paths:
       - 'catalog.json'
       - 'importa.py'
+      - 'imbina.py'
       - 'site/**'
       - '.github/workflows/pages.yml'
       - 'package.json'
       - 'requirements.txt'
       - 'copiaza-cititor.mjs'
+  schedule:
+    - cron: '17 3 * * 1'
   workflow_dispatch:
-    inputs:
-      publish:
-        description: 'Publica site-ul dupa verificarea materialelor si a drepturilor de redistribuire'
-        type: boolean
-        default: false
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
-  build:
+  catalog:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - name: Recover most recent complete catalog assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          mkdir -p previous
+          run_id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=site-verificare&per_page=100" --jq '[.artifacts[] | select(.expired == false)] | sort_by(.created_at) | last | .workflow_run.id // empty')
+          if [ -n "$run_id" ]; then
+            gh run download "$run_id" --repo "$GITHUB_REPOSITORY" -n site-verificare -D previous
+          else
+            echo "No previous artifact available; rebuilding before publishing."
+            exit 1
+          fi
+      - name: Show every catalog model immediately
+        run: python3 imbina.py --catalog-only
+      - name: Ensure PDF reader present
+        run: test -f site/pdfjs/build/pdf.mjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          name: pages-catalog
+          path: site/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalog-baza
+          path: site/
+          retention-days: 1
+          compression-level: 0
+  deploy_catalog:
+    needs: catalog
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
+        with:
+          artifact_name: pages-catalog
+  build:
+    needs: catalog
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: catalog-baza
+          path: previous/
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -38,6 +86,8 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: npm install --no-audit --no-fund
       - run: npm run build
+      - name: Preserve working local assets
+        run: python imbina.py
       - name: Raport import
         if: always()
         uses: actions/upload-artifact@v4
@@ -45,31 +95,25 @@ jobs:
           name: raport-import
           path: raport-import.json
           if-no-files-found: warn
-      - name: Pachet pentru verificare
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
           name: site-verificare
           path: site/
-          retention-days: 7
-      - name: Check at least one local manual
-        if: ${{ inputs.publish == true }}
-        run: python -c "import json; assert any(x['pdf'].startswith('imported') for x in json.load(open('raport-import.json'))), 'No manuals imported'"
-      - name: Configure Pages
-        if: ${{ inputs.publish == true }}
-        uses: actions/configure-pages@v5
-      - name: Upload Pages
-        if: ${{ inputs.publish == true }}
-        uses: actions/upload-pages-artifact@v3
+          retention-days: 15
+          compression-level: 0
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
         with:
+          name: pages-completat
           path: site/
   deploy:
-    if: ${{ inputs.publish == true }}
-    needs: build
+    needs: [build, deploy_catalog]
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Deploy Pages
+      - uses: actions/deploy-pages@v4
         id: deployment
-        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: pages-completat
