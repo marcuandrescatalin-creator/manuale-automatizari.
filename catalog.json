@@ -1137,25 +1137,162 @@
     "id": "nice-rba2",
     "brand": "NICE",
     "model": "RBA2",
-    "kind": "Placă de comandă",
-    "pdf": "",
+    "kind": "Placă · ROBUS 350",
+    "pdf": "https://pilociki.pl/pl/p/file/e06da4aad231746b5207c63fa14d0eac/Instrukcja-RBA2.pdf",
     "photo": "",
     "index": "",
     "photoPages": [
-      "https://www.nice.store.ro/c/piese-de-schimb"
+      "https://fortamigo.com/sliding-gates/nice-rba2-control-unit-for-nice-robus-rb350-sliding-gate-operators"
+    ],
+    "extraPdfs": [],
+    "extraIndexes": []
+  },
+  {
+    "id": "nice-rba2-a",
+    "brand": "NICE",
+    "model": "RBA2/A",
+    "kind": "Placă · ROBUS 350 · revizia A",
+    "pdf": "https://pilociki.pl/pl/p/file/e06da4aad231746b5207c63fa14d0eac/Instrukcja-RBA2.pdf",
+    "photo": "",
+    "index": "",
+    "extraPdfs": [],
+    "photoPages": [
+      "https://pilociki.pl/pl/p/Centrala-Nice-RBA2A-do-napedu-Robus-RB350/3496",
+      "https://www.systems4you.com/en/Control-unit-Nice-RBA2-A"
+    ],
+    "extraIndexes": [
+      "https://pilociki.pl/pl/p/Centrala-Nice-RBA2A-do-napedu-Robus-RB350/3496"
     ]
+  },
+  {
+    "id": "nice-rba3",
+    "brand": "NICE",
+    "model": "RBA3",
+    "kind": "Placă · ROBUS 400 / 600 / 1000",
+    "pdf": "https://www.nerez-komponenty.cz/user/documents/upload/NICE/Manu%C3%A1l%20RBA3.pdf",
+    "photo": "",
+    "index": "",
+    "extraPdfs": [
+      "https://www.niceforyou.com/sites/default/files/upload/manuals/idv0629a01en.pdf",
+      "https://www.nice.com.ro/image/data/Centrale%20de%20comanda/RBA3/ROBUS_04-06-2015.pdf"
+    ],
+    "photoPages": [
+      "https://www.nicegateautomation.co.nz/product/nice-robus-rba3-control-board/"
+    ],
+    "extraIndexes": []
+  },
+  {
+    "id": "nice-rba3-a",
+    "brand": "NICE",
+    "model": "RBA3/A",
+    "kind": "Placă · ROBUS · revizia A",
+    "pdf": "https://www.nice.com.ro/image/data/Centrale%20de%20comanda/RBA3/ROBUS_04-06-2015.pdf",
+    "photo": "",
+    "index": "",
+    "extraPdfs": [],
+    "photoPages": [],
+    "extraIndexes": []
+  },
+  {
+    "id": "nice-rba3-b",
+    "brand": "NICE",
+    "model": "RBA3/B",
+    "kind": "Placă · ROBUS · revizia B",
+    "pdf": "https://www.nice.com.ro/image/data/Centrale%20de%20comanda/RBA3/ROBUS_04-06-2015.pdf",
+    "photo": "",
+    "index": "",
+    "extraPdfs": [],
+    "photoPages": [],
+    "extraIndexes": []
+  },
+  {
+    "id": "nice-rba3-c",
+    "brand": "NICE",
+    "model": "RBA3/C",
+    "kind": "Placă · ROBUS · revizia C",
+    "pdf": "https://www.remote-control-esma.com/media/wysiwyg/ING/PDF/NICE_ROBUS_RBA3.pdf",
+    "photo": "https://www.remote-control-esma.com/media/catalog/product/cache/cee65b3543fdbd392881ac0a52775a25/n/i/nice-rba3_c.jpg",
+    "index": "",
+    "extraPdfs": [
+      "https://www.nice.com.ro/image/data/Centrale%20de%20comanda/RBA3/ROBUS_04-06-2015.pdf"
+    ],
+    "photoPages": [
+      "https://www.remote-control-esma.com/central-nice-rba3-c/"
+    ],
+    "extraIndexes": []
+  },
+  {
+    "id": "nice-rba3-hs",
+    "brand": "NICE",
+    "model": "RBA3/HS",
+    "kind": "Placă · ROBUS Hi-Speed RB250HS / RB500HS",
+    "pdf": "https://www.nice.com.ro/image/data/Centrale%20de%20comanda/RBA3/ROBUS_04-06-2015.pdf",
+    "photo": "",
+    "index": "",
+    "extraPdfs": [
+      "https://www.niceforyou.com/sites/default/files/upload/manuals/idv0629a01en.pdf"
+    ],
+    "photoPages": [
+      "https://nice.store.ro/p/unitate-de-schimb-nice-rba3-hs-pentru-rb250hs-si-rb500hs/"
+    ],
+    "extraIndexes": []
+  },
+  {
+    "id": "nice-rba3hsr10",
+    "brand": "NICE",
+    "model": "RBA3HSR10",
+    "kind": "Placă · ROBUS Hi-Speed · generația R10",
+    "pdf": "",
+    "photo": "https://www.liberotech.com/media/catalog/product/_/r/_r_b_rba3hsr10.jpg",
+    "index": "",
+    "extraPdfs": [],
+    "photoPages": [],
+    "extraIndexes": [
+      "https://fortamigo.com/components-for-sliding-gates/spare-parts-for-the-nice-robus-rb250hs-drive-rb250hsr10"
+    ]
+  },
+  {
+    "id": "nice-rba3r10",
+    "brand": "NICE",
+    "model": "RBA3R10",
+    "kind": "Placă · ROBUS / RUN 1500 · generația R10",
+    "pdf": "https://www.i-pohony.cz/user/related_files/robus400_250hs.pdf",
+    "photo": "",
+    "index": "",
+    "extraPdfs": [],
+    "photoPages": [
+      "https://www.habitat-automatisme.com/pieces-detachees/accessoires-commande/logique-commande/nice/logique-de-commande-nice-sprba3r10.html",
+      "https://saver.sk/en/sliding-gate-operator-spare-parts/nice-rba3r10-control-unit-for-robus-400-600-1000-and-run-1500"
+    ],
+    "extraIndexes": []
   },
   {
     "id": "nice-rba4",
     "brand": "NICE",
     "model": "RBA4",
-    "kind": "Placă de comandă",
-    "pdf": "",
+    "kind": "Placă · ROAD 200 / 400",
+    "pdf": "https://www.nerez-komponenty.cz/user/documents/upload/NICE/Manu%C3%A1l%20RBA4.pdf",
     "photo": "",
     "index": "",
     "photoPages": [
-      "https://www.nice.store.ro/c/piese-de-schimb"
-    ]
+      "https://www.systems4you.com/en/Control-unit-Nice-RBA4"
+    ],
+    "extraPdfs": [],
+    "extraIndexes": []
+  },
+  {
+    "id": "nice-rba4-a",
+    "brand": "NICE",
+    "model": "RBA4/A",
+    "kind": "Placă · ROAD 400 · revizia A",
+    "pdf": "https://www.remote-control-esma.com/media/wysiwyg/ING/PDF/NICE_ROAD400_RBA4A.pdf",
+    "photo": "https://www.remote-control-esma.com/media/catalog/product/cache/cee65b3543fdbd392881ac0a52775a25/n/i/nice-rba4-a.jpg",
+    "index": "",
+    "extraPdfs": [],
+    "photoPages": [
+      "https://www.remote-control-esma.com/nice-rba4-a-control-panel/"
+    ],
+    "extraIndexes": []
   },
   {
     "id": "nice-sna1-a",
