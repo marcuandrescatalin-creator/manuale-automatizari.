@@ -1,0 +1,5 @@
+node_modules/
+site/assets/
+site/pdfjs/
+raport-import.json
+__pycache__/

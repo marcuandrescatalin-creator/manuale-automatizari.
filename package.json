@@ -1,0 +1,11 @@
+{
+  "name": "manuale-automatizari",
+  "private": true,
+  "version": "4.0.0",
+  "dependencies": {
+    "pdfjs-dist": "4.10.38"
+  },
+  "scripts": {
+    "build": "python importa.py && node copiaza-cititor.mjs"
+  }
+}

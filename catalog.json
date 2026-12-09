@@ -1,0 +1,785 @@
+[
+  {
+    "id": "bft-csb-xt",
+    "brand": "BFT",
+    "model": "CSB XT",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "bft-hamal",
+    "brand": "BFT",
+    "model": "HAMAL",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "bft-leo-b-cbb",
+    "brand": "BFT",
+    "model": "LEO B CBB",
+    "kind": "Placă de comandă",
+    "pdf": "https://www.bftautomationuk.com/files/42/All-instruction-manuals/190/Leo-B-CBB----Instruction-manual",
+    "photo": "https://www.bftautomationuk.com/images/Product_image_library/leo-cbb---grey.jpg",
+    "index": ""
+  },
+  {
+    "id": "bft-linx",
+    "brand": "BFT",
+    "model": "LINX",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "bft-merak-ares",
+    "brand": "BFT",
+    "model": "MERAK ARES",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "bft-merak-b",
+    "brand": "BFT",
+    "model": "MERAK B",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "bft-perseo-cbe",
+    "brand": "BFT",
+    "model": "PERSEO CBE",
+    "kind": "Placă de comandă",
+    "pdf": "https://www.bftautomationuk.com/files/42/All-instruction-manuals/221/Perseo-CBE---Instruction-manual",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "bft-rigel-6",
+    "brand": "BFT",
+    "model": "RIGEL 6",
+    "kind": "Placă de comandă",
+    "pdf": "https://www.bftautomationuk.com/files/42/All-instruction-manuals/38/Rigel-6---Instruction-manual",
+    "photo": "https://www.bftautomationuk.com/images/Product_image_library/rigel-6---grey.jpg",
+    "index": ""
+  },
+  {
+    "id": "bft-sirio-c-ba",
+    "brand": "BFT",
+    "model": "SIRIO C BA",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "bft-sirio-c-bb",
+    "brand": "BFT",
+    "model": "SIRIO C BB",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "bft-thalia-l",
+    "brand": "BFT",
+    "model": "THALIA L",
+    "kind": "Placă de comandă",
+    "pdf": "https://www.bftautomationuk.com/files/42/All-instruction-manuals/71/Thalia-L---Instruction-manual",
+    "photo": "https://www.bftautomationuk.com/images/2020/07/23/thalia-l---grey.jpg",
+    "index": ""
+  },
+  {
+    "id": "bft-thalia-p",
+    "brand": "BFT",
+    "model": "THALIA P",
+    "kind": "Placă de comandă",
+    "pdf": "https://www.bftautomationuk.com/files/42/All-instruction-manuals/72/Thalia-P---Instruction-manual",
+    "photo": "https://www.bftautomationuk.com/images/Product_image_library/thalia-p---grey.jpg",
+    "index": ""
+  },
+  {
+    "id": "erreka-am600s",
+    "brand": "ERREKA",
+    "model": "AM600S",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "erreka-am606s",
+    "brand": "ERREKA",
+    "model": "AM606S",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "erreka-clever01",
+    "brand": "ERREKA",
+    "model": "CLEVER01",
+    "kind": "Placă de comandă",
+    "pdf": "https://access.erreka.com/en/descarga/user-manual-clever01/",
+    "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-clever01-instalacion-1024x519.jpg",
+    "index": ""
+  },
+  {
+    "id": "erreka-clever03",
+    "brand": "ERREKA",
+    "model": "CLEVER03",
+    "kind": "Placă de comandă",
+    "pdf": "https://access.erreka.com/en/descarga/clever03-xxxx/",
+    "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-clever03-instalacion-1024x519.jpg",
+    "index": ""
+  },
+  {
+    "id": "erreka-epeb",
+    "brand": "ERREKA",
+    "model": "EPEB",
+    "kind": "Placă de comandă",
+    "pdf": "https://access.erreka.com/wp-content/uploads/2020/11/Manual_instrucciones_cuadro_EPEB-EPEB-PAL.pdf",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "erreka-smart-d201",
+    "brand": "ERREKA",
+    "model": "SMART-D201",
+    "kind": "Placă de comandă",
+    "pdf": "https://access.erreka.com/wp-content/uploads/2020/11/2019-09-19_GUIA_SMART-D201_MSA-114_05-EN-1.pdf",
+    "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-smart-d201-instalacion-1024x519.jpg",
+    "index": ""
+  },
+  {
+    "id": "erreka-vivo-d203",
+    "brand": "ERREKA",
+    "model": "VIVO-D203",
+    "kind": "Placă de comandă",
+    "pdf": "https://access.erreka.com/wp-content/uploads/2020/11/Quick_installation_guide_VIVO-D203_control_panel.pdf.pdf",
+    "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-vivo-d203-instalacion-1024x519.jpg",
+    "index": ""
+  },
+  {
+    "id": "erreka-vivo-i103",
+    "brand": "ERREKA",
+    "model": "VIVO-I103",
+    "kind": "Placă de comandă",
+    "pdf": "https://access.erreka.com/en/descarga/quick-installation-guide-vivo-i103-i203/",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "erreka-vivo-i203",
+    "brand": "ERREKA",
+    "model": "VIVO-I203",
+    "kind": "Placă de comandă",
+    "pdf": "https://access.erreka.com/en/descarga/quick-installation-guide-vivo-i103-i203/",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "erreka-vivo-i204",
+    "brand": "ERREKA",
+    "model": "VIVO-I204",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "erreka-vivo-m101",
+    "brand": "ERREKA",
+    "model": "VIVO-M101",
+    "kind": "Placă de comandă",
+    "pdf": "https://access.erreka.com/en/descarga/9557-2/",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "erreka-vivo-m101pt",
+    "brand": "ERREKA",
+    "model": "VIVO-M101PT",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "erreka-vivo-m201",
+    "brand": "ERREKA",
+    "model": "VIVO-M201",
+    "kind": "Placă de comandă",
+    "pdf": "https://access.erreka.com/en/descarga/manual-vivo-m201-control-board/",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "erreka-vivo-t101",
+    "brand": "ERREKA",
+    "model": "VIVO-T101",
+    "kind": "Placă de comandă",
+    "pdf": "https://access.erreka.com/en/descarga/quick-installation-guide-vivo-t101/",
+    "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-vivo-T101-instalacion-1024x519.jpg",
+    "index": ""
+  },
+  {
+    "id": "faac-410-mps",
+    "brand": "FAAC",
+    "model": "410 MPS",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-452-mps",
+    "brand": "FAAC",
+    "model": "452 MPS",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-455d",
+    "brand": "FAAC",
+    "model": "455D",
+    "kind": "Placă de comandă",
+    "pdf": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-swing-gates/455d-control-board/455d-732452-revc-en.pdf",
+    "photo": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-swing-gates/455d-control-board/455d-control-board-500-w440_w434.jpg",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-596-615-bpr",
+    "brand": "FAAC",
+    "model": "596/615 BPR",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-624-bld",
+    "brand": "FAAC",
+    "model": "624 BLD",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-barriers/624bld-control-board/624bld-500-w440_w434.jpg",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-780d",
+    "brand": "FAAC",
+    "model": "780D",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-sliding-gates/780d/faac-780d-control-board-434x494.jpg",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-844t",
+    "brand": "FAAC",
+    "model": "844T",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-e1sl",
+    "brand": "FAAC",
+    "model": "E1SL",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-e024s",
+    "brand": "FAAC",
+    "model": "E024S",
+    "kind": "Placă de comandă",
+    "pdf": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-swing-gates/e024s-control-board/e024s-revd-gb.pdf",
+    "photo": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-swing-gates/e024s-control-board/e024s-control-board-500-w440_w434.jpg",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-e034",
+    "brand": "FAAC",
+    "model": "E034",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "https://faac.blob.core.windows.net/web/1/root/e034-housing_w434.png",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-e045",
+    "brand": "FAAC",
+    "model": "E045",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-e045s",
+    "brand": "FAAC",
+    "model": "E045S",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-e124",
+    "brand": "FAAC",
+    "model": "E124",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-e124s",
+    "brand": "FAAC",
+    "model": "E124S",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "https://faac.blob.core.windows.net/web/1/root/e124s_w434.png",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-e145",
+    "brand": "FAAC",
+    "model": "E145",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-e145s",
+    "brand": "FAAC",
+    "model": "E145S",
+    "kind": "Placă de comandă",
+    "pdf": "https://www.faac.se/data/pdf/e145s_532369_reva_en.pdf",
+    "photo": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-swing-gates/e145s-control-board/faac-e145s-control-board-02_w434.jpg",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-e145s-lc",
+    "brand": "FAAC",
+    "model": "E145S LC",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-e550",
+    "brand": "FAAC",
+    "model": "E550",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-e680",
+    "brand": "FAAC",
+    "model": "E680",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-barriers/e680/faac-e680-control-board-for-barriers_w434.jpg",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-e721",
+    "brand": "FAAC",
+    "model": "E721",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-sliding-gates/e721/e721-500-w440_w434.jpg",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-e781s-lc",
+    "brand": "FAAC",
+    "model": "E781S LC",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-e844-3ph",
+    "brand": "FAAC",
+    "model": "E844 3PH",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-sliding-gates/e844-3ph/faac-e844-3ph-control-board-001_w434.jpg",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-e850s",
+    "brand": "FAAC",
+    "model": "E850S",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "faac-ep104",
+    "brand": "FAAC",
+    "model": "EP104",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": "https://www.faac.se/manuals.html"
+  },
+  {
+    "id": "motorline-mc2",
+    "brand": "MOTORLINE",
+    "model": "MC2",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "motorline-mc10",
+    "brand": "MOTORLINE",
+    "model": "MC10",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc10-11_en.pdf?v=09052025",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "motorline-mc11",
+    "brand": "MOTORLINE",
+    "model": "MC11",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc10-11_en.pdf?v=09052025",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "motorline-mc50",
+    "brand": "MOTORLINE",
+    "model": "MC50",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc50_en.pdf",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "motorline-mc52",
+    "brand": "MOTORLINE",
+    "model": "MC52",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc52%28eco%29_en.pdf?v=01112026",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "motorline-mc60",
+    "brand": "MOTORLINE",
+    "model": "MC60",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc60_en.pdf",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "motorline-mc61pl",
+    "brand": "MOTORLINE",
+    "model": "MC61PL",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc61pl_en.pdf",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "motorline-mc61se",
+    "brand": "MOTORLINE",
+    "model": "MC61SE",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc61se_pt.pdf",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "motorline-mc62",
+    "brand": "MOTORLINE",
+    "model": "MC62",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc62_en.pdf",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "motorline-mc65",
+    "brand": "MOTORLINE",
+    "model": "MC65",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc65_en.pdf",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "motorline-mc70",
+    "brand": "MOTORLINE",
+    "model": "MC70",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc70_en.pdf",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "motorline-mc76",
+    "brand": "MOTORLINE",
+    "model": "MC76",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc76_pt.pdf",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "motorline-mc91bl-sc",
+    "brand": "MOTORLINE",
+    "model": "MC91BL-SC",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc91bl-sc_en.pdf?v=2062",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "motorline-mc410",
+    "brand": "MOTORLINE",
+    "model": "MC410",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc410_en.pdf?v=28022025",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "motorline-mc415",
+    "brand": "MOTORLINE",
+    "model": "MC415",
+    "kind": "Placă de comandă",
+    "pdf": "https://motorline.pt/download/manuais/eletronica/mc415_es.pdf",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "nice-a924",
+    "brand": "NICE",
+    "model": "A924",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "nice-dpro500",
+    "brand": "NICE",
+    "model": "DPRO500",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "nice-mc200",
+    "brand": "NICE",
+    "model": "MC200",
+    "kind": "Placă de comandă",
+    "pdf": "https://www.niceforyou.com/sites/default/files/upload/manuals/is0609b00mm.pdf",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "nice-mc424l",
+    "brand": "NICE",
+    "model": "MC424L",
+    "kind": "Placă de comandă",
+    "pdf": "https://www.niceforyou.com/sites/default/files/upload/manuals/idv0619a00en.pdf",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "nice-mc800",
+    "brand": "NICE",
+    "model": "MC800",
+    "kind": "Placă de comandă",
+    "pdf": "https://www.niceforyou.com/sites/default/files/upload/manuals/IS0544C00EN.pdf",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "nice-mc824h",
+    "brand": "NICE",
+    "model": "MC824H",
+    "kind": "Placă de comandă",
+    "pdf": "https://www.nice.com.ro/image/data/Centrale%20de%20comanda/MC824H/IST269R02_MC824H_R000.pdf",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "nice-mc824hr",
+    "brand": "NICE",
+    "model": "MC824HR",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "nice-mc824l",
+    "brand": "NICE",
+    "model": "MC824L",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "nice-mca1",
+    "brand": "NICE",
+    "model": "MCA1",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "nice-mca2",
+    "brand": "NICE",
+    "model": "MCA2",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "nice-mca5",
+    "brand": "NICE",
+    "model": "MCA5",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "nice-mcu1",
+    "brand": "NICE",
+    "model": "MCU1",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "nice-mcu2",
+    "brand": "NICE",
+    "model": "MCU2",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "nice-rba2",
+    "brand": "NICE",
+    "model": "RBA2",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "nice-rba4",
+    "brand": "NICE",
+    "model": "RBA4",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "nice-sna1-a",
+    "brand": "NICE",
+    "model": "SNA1/A",
+    "kind": "Placă de comandă",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "pni-ap800c",
+    "brand": "PNI",
+    "model": "AP800C",
+    "kind": "Sistem de automatizare",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "pni-ap800d",
+    "brand": "PNI",
+    "model": "AP800D",
+    "kind": "Sistem de automatizare",
+    "pdf": "https://www.mypni.eu/products/9862/download/manuals/EU10",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "pni-bpl506d",
+    "brand": "PNI",
+    "model": "BPL506D",
+    "kind": "Sistem de automatizare",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "pni-bpl506s",
+    "brand": "PNI",
+    "model": "BPL506S",
+    "kind": "Sistem de automatizare",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "pni-mab300",
+    "brand": "PNI",
+    "model": "MAB300",
+    "kind": "Sistem de automatizare",
+    "pdf": "https://www.mypni.eu/products/8076/download/manuals/EU2",
+    "photo": "",
+    "index": ""
+  },
+  {
+    "id": "pni-mab600",
+    "brand": "PNI",
+    "model": "MAB600",
+    "kind": "Sistem de automatizare",
+    "pdf": "",
+    "photo": "",
+    "index": ""
+  }
+]
