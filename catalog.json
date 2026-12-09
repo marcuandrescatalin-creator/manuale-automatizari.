@@ -6,16 +6,32 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html"
+    ]
   },
   {
     "id": "bft-hamal",
     "brand": "BFT",
     "model": "HAMAL",
     "kind": "Placă de comandă",
-    "pdf": "",
+    "pdf": "https://mastersecurity.ro/images/companies/6/Manuale%20BFT/centrale/HAMAL%20BT%20-%20manual%20limba%20romana.pdf",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html"
+    ]
   },
   {
     "id": "bft-leo-b-cbb",
@@ -24,7 +40,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://www.bftautomationuk.com/files/42/All-instruction-manuals/190/Leo-B-CBB----Instruction-manual",
     "photo": "https://www.bftautomationuk.com/images/Product_image_library/leo-cbb---grey.jpg",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+    ]
   },
   {
     "id": "bft-linx",
@@ -33,7 +54,15 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html"
+    ]
   },
   {
     "id": "bft-merak-ares",
@@ -42,7 +71,15 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html"
+    ]
   },
   {
     "id": "bft-merak-b",
@@ -51,7 +88,15 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html"
+    ]
   },
   {
     "id": "bft-perseo-cbe",
@@ -60,7 +105,15 @@
     "kind": "Placă de comandă",
     "pdf": "https://www.bftautomationuk.com/files/42/All-instruction-manuals/221/Perseo-CBE---Instruction-manual",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html"
+    ]
   },
   {
     "id": "bft-rigel-6",
@@ -69,7 +122,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://www.bftautomationuk.com/files/42/All-instruction-manuals/38/Rigel-6---Instruction-manual",
     "photo": "https://www.bftautomationuk.com/images/Product_image_library/rigel-6---grey.jpg",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+    ]
   },
   {
     "id": "bft-sirio-c-ba",
@@ -78,7 +136,18 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html"
+    ],
+    "extraPdfs": [
+      "https://bft.lt/Manuals/BFT_Sirio_EN_DE_IT_FR_SP_NL.pdf"
+    ]
   },
   {
     "id": "bft-sirio-c-bb",
@@ -87,7 +156,15 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+    ],
+    "photoPages": [
+      "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html"
+    ]
   },
   {
     "id": "bft-thalia-l",
@@ -96,7 +173,15 @@
     "kind": "Placă de comandă",
     "pdf": "https://www.bftautomationuk.com/files/42/All-instruction-manuals/71/Thalia-L---Instruction-manual",
     "photo": "https://www.bftautomationuk.com/images/2020/07/23/thalia-l---grey.jpg",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+    ],
+    "extraPdfs": [
+      "https://www.bftautomationuk.com/files/42/All-instruction-manuals/71/Thalia-L---Instruction-manual.pdf"
+    ]
   },
   {
     "id": "bft-thalia-p",
@@ -105,7 +190,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://www.bftautomationuk.com/files/42/All-instruction-manuals/72/Thalia-P---Instruction-manual",
     "photo": "https://www.bftautomationuk.com/images/Product_image_library/thalia-p---grey.jpg",
-    "index": ""
+    "index": "",
+    "extraIndexes": [
+      "https://www.bftautomationuk.com/resources/instruction-manuals.html",
+      "https://www.bft-antriebe.de/servicebereich/montageanleitungen/steuerungen/",
+      "https://bft.ro/suport-si-asistenta-tehnica-automatizari-ro.html"
+    ]
   },
   {
     "id": "erreka-am600s",
@@ -193,8 +283,8 @@
     "brand": "ERREKA",
     "model": "VIVO-I204",
     "kind": "Placă de comandă",
-    "pdf": "",
-    "photo": "",
+    "pdf": "https://access.erreka.com/en/descarga/quick-installation-guide-vivo-i204-control-panel/",
+    "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-vivo-I204-instalacion-1024x519.jpg",
     "index": ""
   },
   {
@@ -212,7 +302,7 @@
     "model": "VIVO-M101PT",
     "kind": "Placă de comandă",
     "pdf": "",
-    "photo": "",
+    "photo": "https://access.erreka.com/wp-content/uploads/2020/11/cuadro-maniobra-vivo-m101pt-instalacion-1024x519.jpg",
     "index": ""
   },
   {
@@ -240,7 +330,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-452-mps",
@@ -249,7 +344,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-455d",
@@ -258,7 +358,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-swing-gates/455d-control-board/455d-732452-revc-en.pdf",
     "photo": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-swing-gates/455d-control-board/455d-control-board-500-w440_w434.jpg",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-596-615-bpr",
@@ -267,7 +372,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-624-bld",
@@ -276,7 +386,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-barriers/624bld-control-board/624bld-500-w440_w434.jpg",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-780d",
@@ -285,7 +400,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-sliding-gates/780d/faac-780d-control-board-434x494.jpg",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-844t",
@@ -294,7 +414,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-e1sl",
@@ -303,7 +428,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-e024s",
@@ -312,7 +442,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-swing-gates/e024s-control-board/e024s-revd-gb.pdf",
     "photo": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-swing-gates/e024s-control-board/e024s-control-board-500-w440_w434.jpg",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-e034",
@@ -321,7 +456,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "https://faac.blob.core.windows.net/web/1/root/e034-housing_w434.png",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-e045",
@@ -330,7 +470,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-e045s",
@@ -339,7 +484,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-e124",
@@ -348,7 +498,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-e124s",
@@ -357,7 +512,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "https://faac.blob.core.windows.net/web/1/root/e124s_w434.png",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-e145",
@@ -366,7 +526,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-e145s",
@@ -375,7 +540,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://www.faac.se/data/pdf/e145s_532369_reva_en.pdf",
     "photo": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-swing-gates/e145s-control-board/faac-e145s-control-board-02_w434.jpg",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-e145s-lc",
@@ -384,7 +554,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-e550",
@@ -393,7 +568,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-e680",
@@ -402,7 +582,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-barriers/e680/faac-e680-control-board-for-barriers_w434.jpg",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-e721",
@@ -411,7 +596,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-sliding-gates/e721/e721-500-w440_w434.jpg",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-e781s-lc",
@@ -420,7 +610,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-e844-3ph",
@@ -429,7 +624,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "https://faac.blob.core.windows.net/web/1/accessories-and-control-boards/control-boards/for-sliding-gates/e844-3ph/faac-e844-3ph-control-board-001_w434.jpg",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-e850s",
@@ -438,7 +638,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "faac-ep104",
@@ -447,7 +652,12 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": "https://www.faac.se/manuals.html"
+    "index": "https://www.faac.se/manuals.html",
+    "extraIndexes": [
+      "https://www.intelligentsecurity.org/customers/user-guides/automatic-gates/faac/",
+      "https://www.faaconline.fr/faac-documentation-technique/",
+      "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f"
+    ]
   },
   {
     "id": "motorline-mc2",
@@ -456,7 +666,16 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraPdfs": [
+      "https://www.spy-shop.ro/media/custom/upload/_RO_Manual_de_utilizare_Unitate_de_comanda_Motorline_MC2.pdf",
+      "https://static.www.rollergate.hu/images/content/Usar%20Manuals%20-%20EN/mc2_en.pdf"
+    ],
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://www.temosonline.com/en/automations/electronic/control-boards/",
+      "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
   },
   {
     "id": "motorline-mc10",
@@ -465,7 +684,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://motorline.pt/download/manuais/eletronica/mc10-11_en.pdf?v=09052025",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://www.temosonline.com/en/automations/electronic/control-boards/",
+      "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
   },
   {
     "id": "motorline-mc11",
@@ -474,7 +698,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://motorline.pt/download/manuais/eletronica/mc10-11_en.pdf?v=09052025",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://www.temosonline.com/en/automations/electronic/control-boards/",
+      "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
   },
   {
     "id": "motorline-mc50",
@@ -483,7 +712,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://motorline.pt/download/manuais/eletronica/mc50_en.pdf",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://www.temosonline.com/en/automations/electronic/control-boards/",
+      "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
   },
   {
     "id": "motorline-mc52",
@@ -492,7 +726,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://motorline.pt/download/manuais/eletronica/mc52%28eco%29_en.pdf?v=01112026",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://www.temosonline.com/en/automations/electronic/control-boards/",
+      "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
   },
   {
     "id": "motorline-mc60",
@@ -501,7 +740,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://motorline.pt/download/manuais/eletronica/mc60_en.pdf",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://www.temosonline.com/en/automations/electronic/control-boards/",
+      "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
   },
   {
     "id": "motorline-mc61pl",
@@ -510,7 +754,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://motorline.pt/download/manuais/eletronica/mc61pl_en.pdf",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://www.temosonline.com/en/automations/electronic/control-boards/",
+      "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
   },
   {
     "id": "motorline-mc61se",
@@ -519,7 +768,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://motorline.pt/download/manuais/eletronica/mc61se_pt.pdf",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://www.temosonline.com/en/automations/electronic/control-boards/",
+      "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
   },
   {
     "id": "motorline-mc62",
@@ -528,7 +782,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://motorline.pt/download/manuais/eletronica/mc62_en.pdf",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://www.temosonline.com/en/automations/electronic/control-boards/",
+      "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
   },
   {
     "id": "motorline-mc65",
@@ -537,7 +796,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://motorline.pt/download/manuais/eletronica/mc65_en.pdf",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://www.temosonline.com/en/automations/electronic/control-boards/",
+      "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
   },
   {
     "id": "motorline-mc70",
@@ -546,7 +810,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://motorline.pt/download/manuais/eletronica/mc70_en.pdf",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://www.temosonline.com/en/automations/electronic/control-boards/",
+      "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
   },
   {
     "id": "motorline-mc76",
@@ -555,7 +824,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://motorline.pt/download/manuais/eletronica/mc76_pt.pdf",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://www.temosonline.com/en/automations/electronic/control-boards/",
+      "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
   },
   {
     "id": "motorline-mc91bl-sc",
@@ -564,7 +838,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://motorline.pt/download/manuais/eletronica/mc91bl-sc_en.pdf?v=2062",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://www.temosonline.com/en/automations/electronic/control-boards/",
+      "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
   },
   {
     "id": "motorline-mc410",
@@ -573,7 +852,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://motorline.pt/download/manuais/eletronica/mc410_en.pdf?v=28022025",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://www.temosonline.com/en/automations/electronic/control-boards/",
+      "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
   },
   {
     "id": "motorline-mc415",
@@ -582,7 +866,12 @@
     "kind": "Placă de comandă",
     "pdf": "https://motorline.pt/download/manuais/eletronica/mc415_es.pdf",
     "photo": "",
-    "index": ""
+    "index": "",
+    "photoPages": [
+      "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
+      "https://www.temosonline.com/en/automations/electronic/control-boards/",
+      "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline"
+    ]
   },
   {
     "id": "nice-a924",
@@ -591,7 +880,11 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraPdfs": [
+      "https://docs.niceforyou.ru/wp-content/uploads/2022/12/A924.pdf",
+      "https://bayi.niceforyou.com.tr/media/document/kullanim_klavuzlari/a924---sumo-kullan%C4%B1m-k%C4%B1lavuzu_20220420152420.pdf"
+    ]
   },
   {
     "id": "nice-dpro500",
@@ -600,7 +893,10 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraPdfs": [
+      "https://docs.niceforyou.ru/wp-content/uploads/2023/11/dpro500.pdf"
+    ]
   },
   {
     "id": "nice-mc200",
@@ -645,7 +941,10 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraPdfs": [
+      "https://www.niceforyou.com/sites/default/files/upload/manuals/idv0133a01en.pdf"
+    ]
   },
   {
     "id": "nice-mc824l",
@@ -654,7 +953,13 @@
     "kind": "Placă de comandă",
     "pdf": "",
     "photo": "",
-    "index": ""
+    "index": "",
+    "extraPdfs": [
+      "https://nice.ro/index.php?attachment_id=1405&dispatch=attachments.getfile"
+    ],
+    "photoPages": [
+      "https://nice.ro/centrala-de-comanda-pentru-automatizarile-nice-moonclever-mc824l.html"
+    ]
   },
   {
     "id": "nice-mca1",
