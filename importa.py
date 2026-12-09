@@ -35,7 +35,9 @@ def links(url,model):
         is_document=any(k in decoded for k in ('.pdf','/files/','/descarga/','attachments.getfile','/download/manuals/','/media/document/'))
         if urlsplit(href).scheme=='https' and is_document and match(model,label+' '+context+' '+unquote(href)):
             yield href
-def photos(url,e):
+def photos(url,e,follow=True):
+    # Inspect at most a few model-specific product links on a catalog page.
+    # Images still need an exact model identifier in their own metadata.
     soup=BeautifulSoup(page_html(url),'html.parser')
     model=e['model']
     for img in soup.find_all('img'):
@@ -53,7 +55,20 @@ def photos(url,e):
             conflicts=[other['model'] for other in catalog if other['brand']==e['brand'] and other['model']!=model and len(other['model'])>len(model) and match(other['model'],alt+' '+name)]
             if conflicts: continue
             if re.search(r'(?i)logo|icon|banner|thumb-placeholder|noimage|placeholder',alt+' '+name): continue
+            if re.search(r'(?i)replacement for|replaces|replaced by|substitut|remplac|ersetzt|sostitui|compatible with|compatibil',alt+' '+name): continue
             yield href
+    if follow:
+        seen=set()
+        for a in soup.find_all('a',href=True):
+            href=urljoin(url,a['href'])
+            if urlsplit(href).scheme!='https' or urlsplit(href).netloc!=urlsplit(url).netloc: continue
+            if href==url or href in seen or not match(model,a.get_text(' ',strip=True)+' '+unquote(urlsplit(href).path)): continue
+            if not re.search(r'(?i)product|produs|producto|control|central|plac|board|spare|scheda|cuadro|steuerung|eletron|electron|/p/',href): continue
+            if re.search(r'(?i)\.pdf(?:$|\?)|#|cart|wishlist|compare|login',href): continue
+            seen.add(href)
+            if len(seen)>4: break
+            try: yield from photos(href,e,False)
+            except Exception: continue
 def one(e):
     ident=e['id']; dest=site/'assets'/ident; dest.mkdir(parents=True,exist_ok=True)
     row={k:e[k] for k in ('id','brand','model','kind')}
