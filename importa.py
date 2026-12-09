@@ -1,6 +1,7 @@
 import json,re,io,os,hashlib,concurrent.futures
 from pathlib import Path
-from urllib.parse import urljoin,urlsplit
+from urllib.parse import urljoin,urlsplit,unquote
+from functools import lru_cache
 import requests,fitz
 from PIL import Image
 from bs4 import BeautifulSoup
@@ -20,23 +21,47 @@ def fetch(url):
             data.extend(chunk)
             if len(data)>limit: raise ValueError('File exceeds 25 MiB')
         return bytes(data)
+@lru_cache(maxsize=32)
+def page_html(url):
+    return fetch(url)
 def links(url,model):
-    soup=BeautifulSoup(fetch(url),'html.parser')
+    soup=BeautifulSoup(page_html(url),'html.parser')
     for a in soup.find_all('a',href=True):
         href=urljoin(url,a['href'])
         label=a.get_text(' ',strip=True)
-        if urlsplit(href).scheme=='https' and '.pdf' in urlsplit(href).path.lower() and match(model,label+' '+href):
+        if urlsplit(href).scheme=='https' and ('.pdf' in unquote(href).lower() or '/files/' in href or '/descarga/' in href) and match(model,label+' '+unquote(href)):
+            yield href
+def photos(url,e):
+    soup=BeautifulSoup(page_html(url),'html.parser')
+    model=e['model']
+    for img in soup.find_all('img'):
+        alt=img.get('alt','')+' '+img.get('title','')
+        for attr in ('data-src','data-original','src'):
+            source=img.get(attr,'')
+            if not source or source.startswith('data:'): continue
+            href=urljoin(url,source)
+            if urlsplit(href).scheme!='https': continue
+            name=unquote(urlsplit(href).path.rsplit('/',1)[-1])
+            # Only exact model identifiers in the source itself; no generic first image.
+            if not (match(model,alt) or match(model,name)): continue
+            # Do not silently substitute another model's photograph.
+            conflicts=[other['model'] for other in catalog if other['brand']==e['brand'] and other['model']!=model and len(other['model'])>len(model) and match(other['model'],alt+' '+name)]
+            if conflicts: continue
+            if re.search(r'(?i)logo|icon|banner|thumb-placeholder|noimage|placeholder',alt+' '+name): continue
             yield href
 def one(e):
     ident=e['id']; dest=site/'assets'/ident; dest.mkdir(parents=True,exist_ok=True)
     row={k:e[k] for k in ('id','brand','model','kind')}
     row.update(pages=0,localPdf='',image='')
     report={'id':ident,'pdf':'missing','photo':'missing','errors':[]}
-    candidates=[e['pdf']] if e['pdf'] else []
-    if e['index']:
-        try: candidates.extend(links(e['index'],e['model']))
-        except Exception as exc: report['errors'].append(str(exc))
-    for url in dict.fromkeys(candidates):
+    candidates=([e['pdf']] if e['pdf'] else [])+e.get('extraPdfs',[])
+    # Try explicit sources first; fallback to indexed archives only if needed.
+    def pdf_candidates():
+        yield from dict.fromkeys(candidates)
+        for index in dict.fromkeys(([e['index']] if e['index'] else [])+e.get('extraIndexes',[])):
+            try: yield from links(index,e['model'])
+            except Exception as exc: report['errors'].append(f'{index}: {exc}')
+    for url in pdf_candidates():
         try:
             raw=fetch(url)
             if not raw.startswith(b'%PDF'): raise ValueError('Not a PDF')
@@ -50,15 +75,21 @@ def one(e):
             report.update(pdf='imported; review exact revision',pdf_source=url,pages=pages,sha256=hashlib.sha256(raw).hexdigest())
             break
         except Exception as exc: report['errors'].append(f'{url}: {exc}')
-    if e['photo']:
+    def photo_candidates():
+        if e['photo']: yield e['photo']
+        for index in e.get('photoPages',[]):
+            try: yield from photos(index,e)
+            except Exception as exc: report['errors'].append(f'{index}: {exc}')
+    for photo_url in photo_candidates():
         try:
-            raw=fetch(e['photo'])
+            raw=fetch(photo_url)
             with Image.open(io.BytesIO(raw)) as im:
                 im.load()
                 if min(im.size)<120: raise ValueError('Image too small')
                 im=im.convert('RGB'); im.thumbnail((1400,1400)); im.save(dest/'photo.jpg',quality=92,optimize=True)
             row['image']=f'assets/{ident}/photo.jpg'
-            report.update(photo='imported from explicit source; visual review required',photo_source=e['photo'])
+            report.update(photo='imported from explicit source; visual review required',photo_source=photo_url)
+            break
         except Exception as exc: report['errors'].append(str(exc))
     print(ident,report['pdf'],report['photo'],flush=True)
     return row,report
