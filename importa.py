@@ -24,7 +24,7 @@ def fetch(url):
 @lru_cache(maxsize=128)
 def page_html(url):
     return fetch(url)
-def links(url,model):
+def links(url,model,aliases=()):
     soup=BeautifulSoup(page_html(url),'html.parser')
     for a in soup.find_all('a',href=True):
         href=urljoin(url,a['href'])
@@ -33,7 +33,7 @@ def links(url,model):
         context=parent if len(parent)<300 else ''
         decoded=unquote(href).lower()
         is_document=any(k in decoded for k in ('.pdf','/files/','/descarga/','attachments.getfile','/download/manuals/','/media/document/'))
-        if urlsplit(href).scheme=='https' and is_document and match(model,label+' '+context+' '+unquote(href)):
+        if urlsplit(href).scheme=='https' and is_document and any(match(m,label+' '+context+' '+unquote(href)) for m in (model,*aliases)):
             yield href
 def photos(url,e,follow=True):
     # Inspect at most a few model-specific product links on a catalog page.
@@ -79,7 +79,7 @@ def one(e):
     def pdf_candidates():
         yield from dict.fromkeys(candidates)
         for index in dict.fromkeys(([e['index']] if e['index'] else [])+e.get('extraIndexes',[])):
-            try: yield from links(index,e['model'])
+            try: yield from links(index,e['model'],e.get('manualAliases',[]))
             except Exception as exc: report['errors'].append(f'{index}: {exc}')
     for url in pdf_candidates():
         try:
@@ -88,7 +88,8 @@ def one(e):
             with fitz.open(stream=raw,filetype='pdf') as d:
                 if d.needs_pass or not len(d): raise ValueError('Unreadable PDF')
                 sample='\n'.join(d[i].get_text() for i in range(min(20,len(d))))
-                if not match(e['model'],sample): raise ValueError('Model not found in first 8 pages')
+                if not any(match(m,sample) for m in [e['model'],*e.get('manualAliases',[])]): raise ValueError('Exact model or verified alternate designation not found in first 20 pages')
+                if len(d)<2 or re.search(r'(?i)declaration of conformity|d[eé]claration de conformit[eé]',sample[:250]) and not re.search(r'(?i)installation|installer|manual|instruction|programming|montage|instalaci|instala[cç][aã]o|kullan|anleitung',sample): raise ValueError('Not an installation or instruction manual')
                 pages=len(d)
             (dest/'manual.pdf').write_bytes(raw)
             row.update(pages=pages,localPdf=f'assets/{ident}/manual.pdf')
