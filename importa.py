@@ -8,7 +8,7 @@ from bs4 import BeautifulSoup
 root=Path(__file__).resolve().parent
 site=root/'site'
 catalog=json.loads((root/'catalog.json').read_text(encoding='utf-8'))
-limit=25*1024*1024
+limit=60*1024*1024
 def match(model,text):
     parts=re.findall(r'[A-Za-z]+|\d+',model)
     return bool(re.search(r'(?<![A-Za-z0-9])'+r'[\s\-_/]*'.join(map(re.escape,parts))+r'(?![A-Za-z0-9])',text,re.I))
@@ -19,7 +19,7 @@ def fetch(url):
         data=bytearray()
         for chunk in r.iter_content(65536):
             data.extend(chunk)
-            if len(data)>limit: raise ValueError('File exceeds 25 MiB')
+            if len(data)>limit: raise ValueError('File exceeds 60 MiB')
         return bytes(data)
 @lru_cache(maxsize=128)
 def page_html(url):
@@ -29,10 +29,13 @@ def links(url,model,aliases=()):
     for a in soup.find_all('a',href=True):
         href=urljoin(url,a['href'])
         label=a.get_text(' ',strip=True)
-        parent=a.parent.get_text(' ',strip=True) if a.parent else ''
-        context=parent if len(parent)<300 else ''
+        context=''
+        for ancestor in list(a.parents)[:4]:
+            candidate=ancestor.get_text(' ',strip=True)
+            if len(candidate)>300: break
+            context=candidate
         decoded=unquote(href).lower()
-        is_document=any(k in decoded for k in ('.pdf','/files/','/descarga/','attachments.getfile','/download/manuals/','/media/document/'))
+        is_document=any(k in decoded for k in ('.pdf','/files/','/descarga/','attachments.getfile','/download/manuals/','/media/document/','file=','fileuploader/download','/api/media-revision-files/'))
         if urlsplit(href).scheme=='https' and is_document and any(match(m,label+' '+context+' '+unquote(href)) for m in (model,*aliases)):
             yield href
 def photos(url,e,follow=True):
@@ -87,8 +90,8 @@ def one(e):
             if not raw.startswith(b'%PDF'): raise ValueError('Not a PDF')
             with fitz.open(stream=raw,filetype='pdf') as d:
                 if d.needs_pass or not len(d): raise ValueError('Unreadable PDF')
-                sample='\n'.join(d[i].get_text() for i in range(min(20,len(d))))
-                if not any(match(m,sample) for m in [e['model'],*e.get('manualAliases',[])]): raise ValueError('Exact model or verified alternate designation not found in first 20 pages')
+                sample='\n'.join(d[i].get_text() for i in range(len(d)))
+                if not any(match(m,sample) for m in [e['model'],*e.get('manualAliases',[])]): raise ValueError('Exact model or verified alternate designation not found in PDF')
                 if len(d)<2 or re.search(r'(?i)declaration of conformity|d[eé]claration de conformit[eé]',sample[:250]) and not re.search(r'(?i)installation|installer|manual|instruction|programming|montage|instalaci|instala[cç][aã]o|kullan|anleitung',sample): raise ValueError('Not an installation or instruction manual')
                 pages=len(d)
             (dest/'manual.pdf').write_bytes(raw)

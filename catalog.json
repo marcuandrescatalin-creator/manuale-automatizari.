@@ -125,12 +125,16 @@
       "https://agents.lv/item_235_en.html",
       "https://kuban-lider.ru/instruktsii-blokov-upravleniya-bft/",
       "https://prime-pult.ru/support/boards/bft",
-      "https://bftgateopeners.com/store/resources/resources-hub/bft-manuals.html"
+      "https://bftgateopeners.com/store/resources/resources-hub/bft-manuals.html",
+      "https://sc-journal.com/device/bft/csb-xtreme-12/"
     ],
     "photoPages": [
       "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
       "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
       "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ],
+    "manualAliases": [
+      "CSB XTREME"
     ]
   },
   {
@@ -155,6 +159,9 @@
     "photoPages": [
       "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
       "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/"
+    ],
+    "extraPdfs": [
+      "https://www.bftnavody.cz/?file=%C5%98%C3%ADdic%C3%AD+jednotky%7CCSB+XT+EN+5LGS+Navod+k+obsluze+a+Instalaci.pdf&tZHDUkQXfICAd01278nr=1"
     ]
   },
   {
@@ -200,10 +207,13 @@
       "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/"
     ],
     "extraPdfs": [
-      "https://bft.lt/Manuals/BFT_Giotto_30S_60S_BT_EN_DE_IT_FR_SP_NL.pdf"
+      "https://bft.lt/Manuals/BFT_Giotto_30S_60S_BT_EN_DE_IT_FR_SP_NL.pdf",
+      "https://bftgateopeners.com/store/media/pdfs/bft-giotto-30-60-s-bt-manual.pdf",
+      "https://bft.ro/index.php?attachment_id=939&dispatch=attachments.getfile"
     ],
     "manualAliases": [
-      "GIOTTO BT 30"
+      "GIOTTO BT 30",
+      "GIOTTO 30-60 BT"
     ]
   },
   {
@@ -230,11 +240,14 @@
       "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/"
     ],
     "extraPdfs": [
-      "https://bft.lt/Manuals/BFT_Giotto_30S_60S_BT_EN_DE_IT_FR_SP_NL.pdf"
+      "https://bft.lt/Manuals/BFT_Giotto_30S_60S_BT_EN_DE_IT_FR_SP_NL.pdf",
+      "https://bftgateopeners.com/store/media/pdfs/bft-giotto-30-60-s-bt-manual.pdf",
+      "https://bft.ro/index.php?attachment_id=939&dispatch=attachments.getfile"
     ],
     "manualAliases": [
       "GIOTTO S BT 60",
-      "GIOTTO BT 60 S"
+      "GIOTTO BT 60 S",
+      "GIOTTO 60 S BT"
     ]
   },
   {
@@ -368,6 +381,9 @@
       "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
       "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
       "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ],
+    "extraPdfs": [
+      "https://bft.ro/index.php?attachment_id=3574&dispatch=attachments.getfile"
     ]
   },
   {
@@ -393,6 +409,9 @@
       "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
       "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
       "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ],
+    "extraPdfs": [
+      "https://bft.ro/index.php?attachment_id=3574&dispatch=attachments.getfile"
     ]
   },
   {
@@ -431,7 +450,8 @@
       "https://agents.lv/item_235_en.html",
       "https://kuban-lider.ru/instruktsii-blokov-upravleniya-bft/",
       "https://prime-pult.ru/support/boards/bft",
-      "https://bftgateopeners.com/store/resources/resources-hub/bft-manuals.html"
+      "https://bftgateopeners.com/store/resources/resources-hub/bft-manuals.html",
+      "https://bft-automation-uk.mybigcommerce.com/hamal/"
     ],
     "photoPages": [
       "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
@@ -540,12 +560,16 @@
       "https://agents.lv/item_235_en.html",
       "https://kuban-lider.ru/instruktsii-blokov-upravleniya-bft/",
       "https://prime-pult.ru/support/boards/bft",
-      "https://bftgateopeners.com/store/resources/resources-hub/bft-manuals.html"
+      "https://bftgateopeners.com/store/resources/resources-hub/bft-manuals.html",
+      "https://sc-journal.com/device/bft/luna-ac-b/"
     ],
     "photoPages": [
       "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
       "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/",
       "https://bft-automation-uk.mybigcommerce.com/accessories/control-panel/?start=20"
+    ],
+    "extraPdfs": [
+      "https://www.bftnavody.cz/?file=%C5%98%C3%ADdic%C3%AD+jednotky%7CLuna+AC+B+CZ+Navod+k+obsluze+a+Instalaci.pdf&tZHDUkQXfICAd01278nr=1"
     ]
   },
   {
@@ -631,7 +655,8 @@
       "https://agents.lv/item_235_en.html",
       "https://kuban-lider.ru/instruktsii-blokov-upravleniya-bft/",
       "https://prime-pult.ru/support/boards/bft",
-      "https://bftgateopeners.com/store/resources/resources-hub/bft-manuals.html"
+      "https://bftgateopeners.com/store/resources/resources-hub/bft-manuals.html",
+      "https://www.bftnavody.cz/?dir=Posuvn%C3%A9+br%C3%A1ny%7CAres"
     ],
     "photoPages": [
       "https://www.bftautomationuk.com/product-information/image-library/control-panels-openers.html",
@@ -1405,7 +1430,8 @@
     "index": "",
     "extraIndexes": [
       "https://access.erreka.com/en/product/vivo-m101pt/",
-      "https://tecnoparking.com/tienda/es/cuadros-de-maniobra/88-5234-cuadro-de-maniobras-erreka-vivo.html"
+      "https://tecnoparking.com/tienda/es/cuadros-de-maniobra/88-5234-cuadro-de-maniobras-erreka-vivo.html",
+      "https://www.daber.es/en/control-panels/"
     ],
     "photoPages": [
       "https://access.erreka.com/en/product/vivo-m101pt/"
@@ -1758,7 +1784,8 @@
       "https://www.faaconline.fr/faac-documentation-technique/",
       "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f",
       "https://commandes.faaconline.fr/faac-documentation-technique",
-      "https://www.faac.help/en/documents/e045s"
+      "https://www.faac.help/en/documents/e045s",
+      "https://www.faac.help/en/products/e045s"
     ],
     "photoPages": [
       "https://www.faac.co.uk/accessories-and-control-boards/control-boards",
@@ -1911,7 +1938,9 @@
       "https://www.faaconline.fr/faac-documentation-technique/",
       "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f",
       "https://commandes.faaconline.fr/faac-documentation-technique",
-      "https://www.faac.help/en/documents/e781s-lc"
+      "https://www.faac.help/en/documents/e781s-lc",
+      "https://www.faac.help/en/products/746-c-844-c-e781s-lc",
+      "https://www.faac.help/en/documents/746-c-844-c-e781s-lc"
     ],
     "photoPages": [
       "https://www.faac.co.uk/accessories-and-control-boards/control-boards",
@@ -1952,11 +1981,16 @@
       "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f",
       "https://commandes.faaconline.fr/faac-documentation-technique",
       "https://www.faac.help/en/documents/e850s",
-      "https://faac.ch/it/prodotti/automazioni-per-cancelli-2/catalogo/faac-c851-gates/faac-e850s-gates.html/"
+      "https://faac.ch/it/prodotti/automazioni-per-cancelli-2/catalogo/faac-c851-gates/faac-e850s-gates.html/",
+      "https://www.faac.cz/produkt/faac-e850s/",
+      "https://www.faacgroup.com.my/products/family-gates/control-unit-and-accessories-gates/control-units/faac-e850s-gates/"
     ],
     "photoPages": [
       "https://www.faac.co.uk/accessories-and-control-boards/control-boards",
       "https://www.faac.co.uk/accessories-and-control-boards/control-boards?Page=2"
+    ],
+    "extraPdfs": [
+      "https://www.faac.se/data/pdf/c851_532176_revb_en.pdf"
     ]
   },
   {
@@ -2025,6 +2059,9 @@
     "photoPages": [
       "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
       "https://tronicline.com/categoria-produto/centrais-eletronicas/"
+    ],
+    "extraPdfs": [
+      "https://www.spy-shop.ro/fileuploader/download/download/?d=0&file=custom%2Fupload%2FUnitate_de_comanda_pentru_motoare_automatizare_rulouri_si_jaluzele_Motorline_MC4_EVO.pdf"
     ]
   },
   {
@@ -2040,6 +2077,10 @@
       "https://www.temosonline.com/en/automations/electronic/control-boards/",
       "https://www.vonmag.ro/automatizari-porti/placi-de-comanda/producator/Motorline",
       "https://tronicline.com/categoria-produto/centrais-eletronicas/"
+    ],
+    "extraPdfs": [
+      "https://motorline.pt/download/manuais/eletronica/mc10-11_es.pdf",
+      "https://motorline.pt/download/manuais/eletronica/mc10-11_en.pdf"
     ]
   },
   {
@@ -2243,6 +2284,10 @@
     "photoPages": [
       "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
       "https://tronicline.com/categoria-produto/centrais-eletronicas/"
+    ],
+    "extraPdfs": [
+      "https://motorline.pt/download/manuais/eletronica/mc70evo_pt.pdf",
+      "https://motorline.pt/download/manuais/eletronica/mc70evo_fr.pdf"
     ]
   },
   {
@@ -2550,7 +2595,9 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni",
+      "https://yayotomasyon.com/kurulum-dokumanlari"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -2630,7 +2677,9 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni",
+      "https://yayotomasyon.com/kurulum-dokumanlari"
     ],
     "photoPages": [
       "https://gatesandaccessories.co.uk/product-category/automatic-gate-spares/nice-electric-gate-spares/nice-control-boards/",
@@ -2651,7 +2700,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://gatesandaccessories.co.uk/product-category/automatic-gate-spares/nice-electric-gate-spares/nice-control-boards/",
@@ -2669,7 +2719,9 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni",
+      "https://yayotomasyon.com/kurulum-dokumanlari"
     ],
     "photoPages": [
       "https://gatesandaccessories.co.uk/product-category/automatic-gate-spares/nice-electric-gate-spares/nice-control-boards/",
@@ -2690,7 +2742,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://gatesandaccessories.co.uk/product-category/automatic-gate-spares/nice-electric-gate-spares/nice-control-boards/",
@@ -2708,7 +2761,9 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni",
+      "https://yayotomasyon.com/kurulum-dokumanlari"
     ],
     "photoPages": [
       "https://gatesandaccessories.co.uk/product-category/automatic-gate-spares/nice-electric-gate-spares/nice-control-boards/",
@@ -2729,7 +2784,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://gatesandaccessories.co.uk/product-category/automatic-gate-spares/nice-electric-gate-spares/nice-control-boards/",
@@ -2747,7 +2803,9 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni",
+      "https://yayotomasyon.com/kurulum-dokumanlari"
     ],
     "photoPages": [
       "https://gatesandaccessories.co.uk/product-category/automatic-gate-spares/nice-electric-gate-spares/nice-control-boards/",
@@ -2786,7 +2844,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -2805,7 +2864,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://gatesandaccessories.co.uk/product-category/automatic-gate-spares/nice-electric-gate-spares/nice-control-boards/",
@@ -2823,7 +2883,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -2861,7 +2922,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://gatesandaccessories.co.uk/product-category/automatic-gate-spares/nice-electric-gate-spares/nice-control-boards/",
@@ -2882,7 +2944,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://gatesandaccessories.co.uk/product-category/automatic-gate-spares/nice-electric-gate-spares/nice-control-boards/",
@@ -2900,7 +2963,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -2930,7 +2994,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ]
   },
   {
@@ -2949,7 +3014,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ]
   },
   {
@@ -2968,7 +3034,9 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://nice.ro/centrala-de-comanda-motoare-24v-nice-moonclever-mca2.html",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "extraPdfs": [
       "https://bayi.niceforyou.com.tr/media/document/kullanim_klavuzlari/mc424-mca2-kullan%C4%B1m-k%C4%B1lavuzu_20220420152421.pdf"
@@ -2985,7 +3053,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -3012,7 +3081,11 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://manuals.easygates.co.uk/nice-mc800-manual/",
+      "https://fortamigo.pl/instrukcja-techniczna-nice-mc800-z-plytka-mca5",
+      "https://nice.ro/unitate-de-schimb-nice-mca5-pentru-mc800.html",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "extraPdfs": [
       "https://bayi.niceforyou.com.tr/media/document/kullanim_klavuzlari/mc800-mca5-kullanim-klavuzu.pdf"
@@ -3029,7 +3102,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://gatesandaccessories.co.uk/product-category/automatic-gate-spares/nice-electric-gate-spares/nice-control-boards/",
@@ -3047,7 +3121,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://gatesandaccessories.co.uk/product-category/automatic-gate-spares/nice-electric-gate-spares/nice-control-boards/",
@@ -3065,7 +3140,9 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://www.perfektsklep.pl/manufacturer/nice/centrala-sterujaca-do-napedow-d-pro-automatic-nice-nr-kat-ndcc1000.html",
+      "https://www.kosifoglu.com/urun/nice-ndcc1000-d-pro-automatic-kontrol-unitesi"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -3073,7 +3150,8 @@
       "https://www.easygatesdirect.co.uk/store/access-control/door-automation/gate-automation/gate-spares-replacements/control-boards/nice"
     ],
     "extraPdfs": [
-      "https://bayi.niceforyou.com.tr/media/document/kullanim_klavuzlari/ndcc1000-d-pro-automatic-kullanma-kilavuzu.pdf"
+      "https://bayi.niceforyou.com.tr/media/document/kullanim_klavuzlari/ndcc1000-d-pro-automatic-kullanma-kilavuzu.pdf",
+      "https://www.niceforyou.com/sites/default/files/upload/manuals/IS0040A03PL.pdf"
     ]
   },
   {
@@ -3087,7 +3165,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://www.kosifoglu.com/urun/nice-ndcc2000-d-pro-action-kontrol-unitesi-3x400v-2-2-kw"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -3095,7 +3174,9 @@
       "https://www.easygatesdirect.co.uk/store/access-control/door-automation/gate-automation/gate-spares-replacements/control-boards/nice"
     ],
     "extraPdfs": [
-      "https://bayi.niceforyou.com.tr/media/document/kullanim_klavuzlari/ndcc2000-d-pro-action-kullanma-kilavuzu.pdf"
+      "https://bayi.niceforyou.com.tr/media/document/kullanim_klavuzlari/ndcc2000-d-pro-action-kullanma-kilavuzu.pdf",
+      "https://www.niceforyou.com/sites/default/files/upload/manuals/is0396a01mm.pdf",
+      "https://www.niceforyou.com/sites/default/files/upload/manuals/stf_d_pro_action_r000_en.pdf"
     ]
   },
   {
@@ -3109,7 +3190,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -3131,12 +3213,16 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
       "https://gatesandaccessories.co.uk/product-category/automatic-gate-spares/nice-electric-gate-spares/nice-control-boards/",
       "https://www.easygatesdirect.co.uk/store/access-control/door-automation/gate-automation/gate-spares-replacements/control-boards/nice"
+    ],
+    "extraPdfs": [
+      "https://www.niceforyou.com/sites/default/files/upload/manuals/IS0011A03MM.pdf"
     ]
   },
   {
@@ -3158,7 +3244,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ]
   },
   {
@@ -3180,7 +3267,8 @@
       "https://pilociki.pl/pl/p/Centrala-Nice-RBA2A-do-napedu-Robus-RB350/3496",
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ]
   },
   {
@@ -3203,7 +3291,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ]
   },
   {
@@ -3222,7 +3311,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ]
   },
   {
@@ -3241,7 +3331,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ]
   },
   {
@@ -3261,7 +3352,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ]
   },
   {
@@ -3283,7 +3375,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ]
   },
   {
@@ -3300,7 +3393,8 @@
       "https://fortamigo.com/components-for-sliding-gates/spare-parts-for-the-nice-robus-rb250hs-drive-rb250hsr10",
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ]
   },
   {
@@ -3321,7 +3415,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ]
   },
   {
@@ -3341,7 +3436,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ]
   },
   {
@@ -3359,7 +3455,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ]
   },
   {
@@ -3373,7 +3470,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -3395,7 +3493,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -3417,7 +3516,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -3439,7 +3539,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -3461,7 +3562,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -3483,7 +3585,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -3523,7 +3626,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -3550,7 +3654,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ]
   },
   {
@@ -3564,7 +3669,8 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -3640,7 +3746,9 @@
     "extraIndexes": [
       "https://bayi.niceforyou.com.tr/documentarea/kullanim_klavuzlari",
       "https://nice.ro/suport-si-asistenta-tehnica-automatizari.html",
-      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/"
+      "https://www.nice-ua.com/tehpodderzhka/dokumentaciya/",
+      "https://fortamigo.ro/manuale-si-instructiuni",
+      "https://yayotomasyon.com/kurulum-dokumanlari"
     ],
     "photoPages": [
       "https://www.nice.store.ro/c/piese-de-schimb",
@@ -3756,10 +3864,12 @@
     "index": "",
     "photoPages": [],
     "extraIndexes": [
-      "https://www.pni.ro/kit-automatizare-porti-batante-pni-mab600-cu-2-motoare-lampa-fotocelule-telecomenzi-si-panou-de-control-lungime-poarta-2-x-3m-max-greutate-porti-max-600-kg-cu-limitator-de-cursa.html"
+      "https://www.pni.ro/kit-automatizare-porti-batante-pni-mab600-cu-2-motoare-lampa-fotocelule-telecomenzi-si-panou-de-control-lungime-poarta-2-x-3m-max-greutate-porti-max-600-kg-cu-limitator-de-cursa.html",
+      "https://www.atria-europe.com/kit-pni-mab600-for-swing-gate--600kg/"
     ],
     "extraPdfs": [
-      "https://www.mypni.eu/products/11019/download/manuals/EU10"
+      "https://www.mypni.eu/products/11019/download/manuals/EU10",
+      "https://cdn.dedeman.ro/media/catalog/product/fise-tehnice/MDU_6077418_BL.pdf"
     ]
   },
   {
