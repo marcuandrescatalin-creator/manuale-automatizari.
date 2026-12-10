@@ -1847,6 +1847,9 @@
     "photoPages": [
       "https://www.faac.co.uk/accessories-and-control-boards/control-boards",
       "https://www.faac.co.uk/accessories-and-control-boards/control-boards?Page=2"
+    ],
+    "extraPdfs": [
+      "https://faac.blob.core.windows.net/web/1/root/e145s-lc-532605-reva-en.pdf"
     ]
   },
   {
@@ -1929,6 +1932,10 @@
       "https://www.torix.de/betriebsanleitungen-torsteuerungen-a-f",
       "https://commandes.faaconline.fr/faac-documentation-technique",
       "https://www.faac.help/en/documents/e844-3ph"
+    ],
+    "extraPdfs": [
+      "https://faac.blob.core.windows.net/web/1/root/e844-3ph-532315-reva-en.pdf",
+      "https://www.faac-shop.de/media/files_public/9bd69a6c71ccc3fc18771996e435a1fb/Faac%20Steuerung%20E844%203PH.pdf"
     ]
   },
   {
@@ -2230,7 +2237,8 @@
     "index": "",
     "extraIndexes": [
       "https://sc-journal.com/device/motorline-professional/mc4-evo/",
-      "https://www.motorlinemx.com/productos/automatismos/motores-batientes/electronica/"
+      "https://www.motorlinemx.com/productos/automatismos/motores-batientes/electronica/",
+      "https://sc-journal.com/device/motorline-professional/mc70-evo/"
     ],
     "photoPages": [
       "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
@@ -2278,6 +2286,10 @@
     "photoPages": [
       "https://www.focalsystem.pt/automatismos-motorline-produto-4000-2.html",
       "https://tronicline.com/categoria-produto/centrais-eletronicas/"
+    ],
+    "extraPdfs": [
+      "https://motorline.pt/download/manuais/eletronica/mc90bl-br_en.pdf?v=11012025",
+      "https://www.spy-shop.ro/fileuploader/download/download/?d=0&file=custom%2Fupload%2FFisa_tehnica_si_manual_de_utilizare_MC90BL-BR.pdf"
     ]
   },
   {
